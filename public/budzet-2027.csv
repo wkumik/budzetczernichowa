@@ -1,0 +1,223 @@
+﻿rodzaj;grupa;kod rozdziału;nazwa;miejscowość;kwota zł;na mieszkańca zł
+wydatek;Szkoły i przedszkola;80101;Szkoły podstawowe;;30933681,30;1994,82
+wydatek;Szkoły i przedszkola;80104;Przedszkola;;11417760,00;736,30
+wydatek;Szkoły i przedszkola;80150;Wsparcie uczniów ze szczególnymi potrzebami w szkołach;;3597000,00;231,96
+wydatek;Szkoły i przedszkola;80149;Wsparcie dzieci ze szczególnymi potrzebami w przedszkolach;;2699812,00;174,10
+wydatek;Szkoły i przedszkola;80107;Świetlice szkolne;;2360291,00;152,21
+wydatek;Szkoły i przedszkola;80113;Dowożenie uczniów do szkół;;1265500,00;81,61
+wydatek;Szkoły i przedszkola;80148;Stołówki;;701027,00;45,21
+wydatek;Szkoły i przedszkola;80103;Zerówki w szkołach;;654697,00;42,22
+wydatek;Szkoły i przedszkola;80195;Pozostałe wydatki na oświatę;;288709,00;18,62
+wydatek;Szkoły i przedszkola;80146;Szkolenia nauczycieli;;193492,00;12,48
+wydatek;Szkoły i przedszkola;85406;Poradnie psychologiczno-pedagogiczne;;82550,00;5,32
+wydatek;Rodzina, zdrowie i pomoc społeczna;85502;Świadczenia rodzinne i alimenty;;5339906,00;344,35
+wydatek;Rodzina, zdrowie i pomoc społeczna;85219;Ośrodek Pomocy Społecznej;;3073403,46;198,19
+wydatek;Rodzina, zdrowie i pomoc społeczna;85516;Żłobek i opieka nad dziećmi do 3 lat;;2779210,00;179,22
+wydatek;Rodzina, zdrowie i pomoc społeczna;85202;Pobyt mieszkańców w domach pomocy społecznej;;2201000,00;141,94
+wydatek;Rodzina, zdrowie i pomoc społeczna;85395;Projekty społeczne;;2043240,82;131,76
+wydatek;Rodzina, zdrowie i pomoc społeczna;85216;Zasiłki stałe;;549639,00;35,44
+wydatek;Rodzina, zdrowie i pomoc społeczna;85504;Wspieranie rodzin;;425331,00;27,43
+wydatek;Rodzina, zdrowie i pomoc społeczna;85228;Usługi opiekuńcze w domu;;366937,00;23,66
+wydatek;Rodzina, zdrowie i pomoc społeczna;85230;Dożywianie;;316000,00;20,38
+wydatek;Rodzina, zdrowie i pomoc społeczna;85154;Przeciwdziałanie alkoholizmowi;;300000,00;19,35
+wydatek;Rodzina, zdrowie i pomoc społeczna;85508;Rodziny zastępcze;;300000,00;19,35
+wydatek;Rodzina, zdrowie i pomoc społeczna;85510;Placówki opiekuńczo-wychowawcze;;200000,00;12,90
+wydatek;Rodzina, zdrowie i pomoc społeczna;85295;Pozostała pomoc społeczna;;197230,00;12,72
+wydatek;Rodzina, zdrowie i pomoc społeczna;85214;Zasiłki okresowe i celowe;;184838,00;11,92
+wydatek;Rodzina, zdrowie i pomoc społeczna;85203;Ośrodki wsparcia;;102569,00;6,61
+wydatek;Rodzina, zdrowie i pomoc społeczna;85205;Przeciwdziałanie przemocy domowej;;53399,00;3,44
+wydatek;Rodzina, zdrowie i pomoc społeczna;85513;Składki zdrowotne opiekunów i rodzin;;43023,00;2,77
+wydatek;Rodzina, zdrowie i pomoc społeczna;85213;Składki zdrowotne osób na zasiłkach;;42473,00;2,74
+wydatek;Rodzina, zdrowie i pomoc społeczna;85153;Zwalczanie narkomanii;;20000,00;1,29
+wydatek;Rodzina, zdrowie i pomoc społeczna;85158;Izby wytrzeźwień;;8000,00;0,52
+wydatek;Rodzina, zdrowie i pomoc społeczna;85215;Dodatki mieszkaniowe;;7000,00;0,45
+wydatek;Rodzina, zdrowie i pomoc społeczna;85515;Koordynacja świadczeń z innymi krajami;;5000,00;0,32
+wydatek;Drogi i autobusy;60004;Autobusy;;6650000,00;428,84
+wydatek;Drogi i autobusy;60016;Drogi gminne;;6143688,31;396,19
+wydatek;Drogi i autobusy;60014;Drogi powiatowe;;2659487,84;171,50
+wydatek;Drogi i autobusy;60013;Droga wojewódzka 780;;152500,00;9,83
+wydatek;Drogi i autobusy;60020;Przystanki;;60000,00;3,87
+wydatek;Urząd i administracja;75023;Urząd Gminy;;11193838,00;721,86
+wydatek;Urząd i administracja;75085;Wspólna obsługa jednostek gminy;;1987304,00;128,16
+wydatek;Urząd i administracja;75095;Pozostałe wydatki administracji;;853456,80;55,04
+wydatek;Urząd i administracja;75011;Zadania zlecone przez państwo;;717086,00;46,24
+wydatek;Urząd i administracja;75022;Rada Gminy;;345100,00;22,25
+wydatek;Urząd i administracja;75092;Spadki, które przejęła gmina;;320542,93;20,67
+wydatek;Urząd i administracja;75075;Promocja gminy;;101000,00;6,51
+wydatek;Urząd i administracja;75101;Rejestr wyborców;;3200,00;0,21
+wydatek;Urząd i administracja;75224;Kwalifikacja wojskowa;;2000,00;0,13
+wydatek;Urząd i administracja;75281;Ochrona ludności i obrona cywilna;;800,00;0,05
+wydatek;Urząd i administracja;75212;Pozostałe wydatki obronne;;500,00;0,03
+wydatek;Śmieci, oświetlenie i środowisko;90002;Śmieci;;10858425,19;700,23
+wydatek;Śmieci, oświetlenie i środowisko;90015;Oświetlenie ulic;;1740503,64;112,24
+wydatek;Śmieci, oświetlenie i środowisko;90001;Zatrzymywanie deszczówki;;1316719,39;84,91
+wydatek;Śmieci, oświetlenie i środowisko;90005;Ochrona powietrza;;507120,00;32,70
+wydatek;Śmieci, oświetlenie i środowisko;90013;Schronisko i opieka nad zwierzętami;;270000,00;17,41
+wydatek;Śmieci, oświetlenie i środowisko;90026;Inne działania związane z odpadami;;250000,00;16,12
+wydatek;Śmieci, oświetlenie i środowisko;90004;Zieleń;;192607,20;12,42
+wydatek;Śmieci, oświetlenie i środowisko;90003;Sprzątanie miejsc publicznych;;180736,24;11,66
+wydatek;Śmieci, oświetlenie i środowisko;90095;Pozostałe;;71000,00;4,58
+wydatek;Kultura, sport i turystyka;92116;Biblioteki;;1872784,18;120,77
+wydatek;Kultura, sport i turystyka;92605;Sport;;1571300,00;101,33
+wydatek;Kultura, sport i turystyka;92195;Pozostała kultura;;790620,00;50,98
+wydatek;Kultura, sport i turystyka;92601;Boiska i obiekty sportowe;;248743,78;16,04
+wydatek;Kultura, sport i turystyka;92105;Wydarzenia i zadania kulturalne;;226500,00;14,61
+wydatek;Kultura, sport i turystyka;92695;Orlik w Wołowicach i place zabaw;;226000,00;14,57
+wydatek;Kultura, sport i turystyka;92503;Pomniki przyrody;;65000,00;4,19
+wydatek;Kultura, sport i turystyka;63003;Turystyka;;31000,00;2,00
+wydatek;Kultura, sport i turystyka;92109;Świetlica w Zagaciu;;21352,30;1,38
+wydatek;Grunty, budynki, woda i kanalizacja;70005;Grunty i budynki gminne;;2556112,16;164,84
+wydatek;Grunty, budynki, woda i kanalizacja;01044;Kanalizacja;;526200,00;33,93
+wydatek;Grunty, budynki, woda i kanalizacja;01008;Rowy i ochrona przed powodzią;;343700,00;22,16
+wydatek;Grunty, budynki, woda i kanalizacja;01095;Drogi do pól i sprawy rolnictwa;;339000,00;21,86
+wydatek;Grunty, budynki, woda i kanalizacja;70007;Mieszkania gminne;;307300,00;19,82
+wydatek;Grunty, budynki, woda i kanalizacja;01043;Wodociągi;;100000,00;6,45
+wydatek;Grunty, budynki, woda i kanalizacja;71004;Plany zagospodarowania;;75000,00;4,84
+wydatek;Grunty, budynki, woda i kanalizacja;71035;Cmentarze;;75000,00;4,84
+wydatek;Grunty, budynki, woda i kanalizacja;02095;Lasy;;38000,00;2,45
+wydatek;Grunty, budynki, woda i kanalizacja;01030;Izby rolnicze;;22334,00;1,44
+wydatek;Grunty, budynki, woda i kanalizacja;70095;Pozostałe;;12000,00;0,77
+wydatek;Odsetki od długu;75702;Odsetki od kredytów i pożyczek;;2800000,00;180,56
+wydatek;Straż pożarna i bezpieczeństwo;75412;Ochotnicze straże pożarne;;2089580,06;134,75
+wydatek;Straż pożarna i bezpieczeństwo;75421;Zarządzanie kryzysowe;;150000,00;9,67
+wydatek;Straż pożarna i bezpieczeństwo;75411;Wsparcie Państwowej Straży Pożarnej;;40000,00;2,58
+wydatek;Straż pożarna i bezpieczeństwo;75414;Obrona cywilna;;25000,00;1,61
+wydatek;Straż pożarna i bezpieczeństwo;75405;Wsparcie Policji;;6000,00;0,39
+wydatek;Rezerwy;75818;Rezerwa ogólna i celowe;;1538930,06;99,24
+dochód;Część Twojego podatku PIT;;Część Twojego podatku PIT;;70885368,00;4571,19
+dochód;Podatek od nieruchomości;;Podatek od nieruchomości;;10100000,00;651,32
+dochód;Subwencja z budżetu państwa;;Subwencja z budżetu państwa;;8178969,00;527,44
+dochód;Dotacje na bieżące zadania;;Dotacje na bieżące zadania;;7449009,92;480,36
+dochód;Dotacje na inwestycje;;Dotacje na inwestycje;;6540899,53;421,80
+dochód;Opłaty za śmieci;;Opłaty za śmieci;;5300000,00;341,78
+dochód;Sprzedaż gminnych działek;;Sprzedaż gminnych działek;;3200000,00;206,36
+dochód;Inne podatki lokalne;;Inne podatki lokalne;;2793500,00;180,14
+dochód;Opłaty rodziców;;Opłaty rodziców;;2060072,70;132,85
+dochód;Czynsze i dzierżawy;;Czynsze i dzierżawy;;1554800,00;100,26
+dochód;Część podatku CIT od firm;;Część podatku CIT od firm;;677243,00;43,67
+dochód;Pozostałe wpływy;;Pozostałe wpływy;;2487600,00;160,42
+inwestycja (zawarta w wydatkach);Woda;01008;Sprzęt i wyposażenie (melioracje);;9900,00;0,64
+inwestycja (zawarta w wydatkach);Woda;01008;Projekt zbiornika przeciwpowodziowego;Czułówek;200000,00;12,90
+inwestycja (zawarta w wydatkach);Woda;01043;Wykup sieci wodociągowej;;100000,00;6,45
+inwestycja (zawarta w wydatkach);Kanalizacja;01044;Dopłaty do przydomowych oczyszczalni;;45000,00;2,90
+inwestycja (zawarta w wydatkach);Kanalizacja;01044;Projekt kanalizacji sanitarnej;Dąbrowa Szlachecka;430000,00;27,73
+inwestycja (zawarta w wydatkach);Kanalizacja;01044;Wykup sieci kanalizacyjnej;;50000,00;3,22
+inwestycja (zawarta w wydatkach);Drogi;01095;Modernizacja dróg dojazdowych do pól;;300000,00;19,35
+inwestycja (zawarta w wydatkach);Drogi;60013;Projekt rozbudowy drogi wojewódzkiej 780 (850 m);Przeginia Duchowna;150000,00;9,67
+inwestycja (zawarta w wydatkach);Drogi;60014;Modernizacja dróg powiatowych Liszki–Czernichów i Rączna–Wołowice;Czernichów, Wołowice;1509487,84;97,34
+inwestycja (zawarta w wydatkach);Drogi;60014;Projekt chodnika i przejścia przy drodze powiatowej 2183K;Zagacie, Nowa Wieś Szlachecka;150000,00;9,67
+inwestycja (zawarta w wydatkach);Drogi;60014;Projekt chodnika przy drodze powiatowej 2184K;Nowa Wieś Szlachecka;150000,00;9,67
+inwestycja (zawarta w wydatkach);Drogi;60014;Projekt odwodnienia skrzyżowania dróg 2183K i 2186K;Czernichów;300000,00;19,35
+inwestycja (zawarta w wydatkach);Drogi;60014;Projekt przebudowy drogi powiatowej 2187K;Kłokoczyn, Czernichów;550000,00;35,47
+inwestycja (zawarta w wydatkach);Drogi;60016;Chodnik przy skrzyżowaniu ul. Piastowskiej i Sąsiedzkiej;Wołowice;30000,00;1,93
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt odwodnienia ul. Słonecznikowej;Rybna;90000,00;5,80
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt przebudowy ul. Słonecznej;Kamień;80000,00;5,16
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt przebudowy ul. Załęg;Rusocice;59778,00;3,85
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt przebudowy skrzyżowania ul. Jałowcowej z Krakowską;Rusocice;60000,00;3,87
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt przebudowy ul. Leszczynowej;Dąbrowa Szlachecka;41352,30;2,67
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt odwodnienia ul. Wiejskiej;Rusocice;16352,30;1,05
+inwestycja (zawarta w wydatkach);Drogi;60016;Nowe nakładki asfaltowe;;600000,00;38,69
+inwestycja (zawarta w wydatkach);Drogi;60016;Modernizacja ul. Przemysłowej;Czernichów;200000,00;12,90
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt modernizacji ul. Złotej;Wołowice;81057,00;5,23
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt odwodnienia ul. Zielnej;Rybna;70000,00;4,51
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt przebudowy dróg gminnych;Wołowice, Zagacie, Kamień;530000,00;34,18
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt przebudowy mostu przy ul. Błękitnej;Czułówek;90000,00;5,80
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt przebudowy przepustu na ul. Malowniczej;Rybna;90000,00;5,80
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt nowej drogi do ul. Parkowej;Czernichów;260000,00;16,77
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt ul. Rubinowej i ul. Fiołkowej z odwodnieniem i oświetleniem;Przeginia Duchowna, Rybna;123000,00;7,93
+inwestycja (zawarta w wydatkach);Drogi;60016;Przebudowa ul. Uroczej;Przeginia Narodowa;200000,00;12,90
+inwestycja (zawarta w wydatkach);Drogi;60016;Przebudowa ul. Weneckiej;Przeginia Narodowa;150000,00;9,67
+inwestycja (zawarta w wydatkach);Drogi;60016;Przebudowa ul. Porannej Rosy;Wołowice;150000,00;9,67
+inwestycja (zawarta w wydatkach);Drogi;60016;Przebudowa ul. Słonecznej;Rybna;145000,00;9,35
+inwestycja (zawarta w wydatkach);Drogi;60016;Dokumentacja robót drogowych;;30000,00;1,93
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt przebudowy ul. Flisackiej;Czernichów;80000,00;5,16
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt przebudowy ul. Lipowej;Czernichów;80000,00;5,16
+inwestycja (zawarta w wydatkach);Drogi;60016;Modernizacja dróg gminnych;Kamień;76352,30;4,92
+inwestycja (zawarta w wydatkach);Drogi;60016;Modernizacja dróg gminnych;Nowa Wieś Szlachecka;148046,89;9,55
+inwestycja (zawarta w wydatkach);Drogi;60016;Modernizacja dróg gminnych;Przeginia Narodowa;51132,45;3,30
+inwestycja (zawarta w wydatkach);Drogi;60016;Modernizacja dróg gminnych;Rusocice;60000,00;3,87
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt odwodnienia ul. Jaśminowej;Rybna;15000,00;0,97
+inwestycja (zawarta w wydatkach);Drogi;60016;Projekt przepustu na ul. Malowniczej;Rybna;10000,00;0,64
+inwestycja (zawarta w wydatkach);Drogi;60016;Modernizacja ul. Krokusowej;Rybna;150000,00;9,67
+inwestycja (zawarta w wydatkach);Drogi;60016;Modernizacja ul. Słonecznej;Rybna;59478,53;3,84
+inwestycja (zawarta w wydatkach);Drogi;60016;Modernizacja dróg gminnych;Wołowice;190000,00;12,25
+inwestycja (zawarta w wydatkach);Drogi;60016;Modernizacja ul. Świerkowej i Nad Strachą;Zagacie;55000,00;3,55
+inwestycja (zawarta w wydatkach);Grunty i budynki;70005;Zakup nieruchomości na cele publiczne;;350000,00;22,57
+inwestycja (zawarta w wydatkach);Grunty i budynki;70005;Wykup gruntów;;600000,00;38,69
+inwestycja (zawarta w wydatkach);Grunty i budynki;70005;Wykup gruntów pod drogi;Wołowice, Rybna, Kamień;580000,00;37,40
+inwestycja (zawarta w wydatkach);Grunty i budynki;70005;Modernizacja budynków gminnych;;60512,16;3,90
+inwestycja (zawarta w wydatkach);Grunty i budynki;70005;Modernizacja Domu Ludowego;Przeginia Duchowna;52000,00;3,35
+inwestycja (zawarta w wydatkach);Grunty i budynki;70005;Modernizacja remizy OSP;Kamień;300000,00;19,35
+inwestycja (zawarta w wydatkach);Grunty i budynki;70005;Projekt gazu i ogrzewania w remizie OSP;Kamień;30000,00;1,93
+inwestycja (zawarta w wydatkach);Grunty i budynki;70007;Modernizacja budynku przy ul. Okrąglica 7;Przeginia Duchowna;100000,00;6,45
+inwestycja (zawarta w wydatkach);Grunty i budynki;70007;Modernizacja budynku przy ul. Śląskiej 2;Przeginia Duchowna;150000,00;9,67
+inwestycja (zawarta w wydatkach);Grunty i budynki;71035;Sprzęt i wyposażenie (cmentarze);;1000,00;0,06
+inwestycja (zawarta w wydatkach);Urząd;75022;Sprzęt i wyposażenie (rada gminy);;2000,00;0,13
+inwestycja (zawarta w wydatkach);Urząd;75023;Sprzęt i wyposażenie (urząd);;115000,00;7,42
+inwestycja (zawarta w wydatkach);Urząd;75023;Sprzęt biurowy;;10000,00;0,64
+inwestycja (zawarta w wydatkach);Urząd;75023;Meble w urzędzie;;12000,00;0,77
+inwestycja (zawarta w wydatkach);Urząd;75023;Winda w budynku Urzędu Gminy;;220000,00;14,19
+inwestycja (zawarta w wydatkach);Urząd;75023;Wentylacja w budynku Urzędu Gminy;;60000,00;3,87
+inwestycja (zawarta w wydatkach);Urząd;75085;Sprzęt i wyposażenie (wspólna obsługa);;10000,00;0,64
+inwestycja (zawarta w wydatkach);Urząd;75085;Licencje i oprogramowanie (wspólna obsługa);;5000,00;0,32
+inwestycja (zawarta w wydatkach);Urząd;75095;Sprzęt i wyposażenie (administracja);;10000,00;0,64
+inwestycja (zawarta w wydatkach);Straż i bezpieczeństwo;75412;Remont budynku OSP;Rybna;30000,00;1,93
+inwestycja (zawarta w wydatkach);Straż i bezpieczeństwo;75412;Średni samochód ratowniczo-gaśniczy dla OSP;Rybna;600000,00;38,69
+inwestycja (zawarta w wydatkach);Straż i bezpieczeństwo;75414;Sprzęt i wyposażenie (obrona cywilna);;10000,00;0,64
+inwestycja (zawarta w wydatkach);Rezerwa;75818;Rezerwa na inwestycje;;314728,30;20,30
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80101;Sprzęt i wyposażenie (szkoły);;96950,00;6,25
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80101;Licencje i oprogramowanie (szkoły);;9000,00;0,58
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80101;Modernizacja sieci informatycznej w szkole;Kamień;20000,00;1,29
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80101;Parking przy szkole;Przeginia Duchowna;66352,30;4,28
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80101;Sala sensoryczna w szkole;Rusocice;30000,00;1,93
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80101;Modernizacja budynku szkoły;Kłokoczyn;150000,00;9,67
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80101;Modernizacja budynku szkoły;Wołowice;340000,00;21,93
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80101;Modernizacja sieci informatycznej w szkole;Kamień;20000,00;1,29
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80101;Modernizacja toalet w szkole;Rybna;160000,00;10,32
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80101;Projekt kanalizacji deszczowej i zbiornika przy szkole;Kamień;50000,00;3,22
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80103;Sprzęt i wyposażenie (zerówki);;1500,00;0,10
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80104;Sprzęt i wyposażenie (przedszkola);;26000,00;1,68
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80104;Piec do kuchni w przedszkolu;Czernichów;20000,00;1,29
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80104;Piec do kuchni w przedszkolu;Czernichów;25000,00;1,61
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80104;Dostosowanie przedszkola do potrzeb zerówki;Kamień;200000,00;12,90
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80107;Sprzęt i wyposażenie (świetlice szkolne);;1000,00;0,06
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80149;Sprzęt i wyposażenie (specjalne potrzeby, przedszkola);;8000,00;0,52
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;80150;Sprzęt i wyposażenie (specjalne potrzeby, szkoły);;43000,00;2,77
+inwestycja (zawarta w wydatkach);Zdrowie i pomoc;85154;Sprzęt i wyposażenie (profilaktyka uzależnień);;10000,00;0,64
+inwestycja (zawarta w wydatkach);Zdrowie i pomoc;85154;Urządzenia na place zabaw;;56400,00;3,64
+inwestycja (zawarta w wydatkach);Zdrowie i pomoc;85219;Sprzęt i wyposażenie (pomoc społeczna);;19000,00;1,23
+inwestycja (zawarta w wydatkach);Zdrowie i pomoc;85219;Licencje i oprogramowanie (pomoc społeczna);;4800,00;0,31
+inwestycja (zawarta w wydatkach);Zdrowie i pomoc;85219;Przebudowa budynku na Centrum Usług Społecznych;Czernichów;201883,46;13,02
+inwestycja (zawarta w wydatkach);Szkoły i przedszkola;85395;Sprzęt do cyfryzacji szkół (projekt unijny);;40000,00;2,58
+inwestycja (zawarta w wydatkach);Woda;90001;Zatrzymywanie deszczówki przy szkole;Przeginia Duchowna;1316719,39;84,91
+inwestycja (zawarta w wydatkach);Śmieci;90002;Sprzęt i wyposażenie (odpady);;10000,00;0,64
+inwestycja (zawarta w wydatkach);Śmieci;90002;Budowa punktu selektywnej zbiórki odpadów (PSZOK);;3828207,19;246,87
+inwestycja (zawarta w wydatkach);Śmieci;90003;Sprzęt i wyposażenie (sprzątanie);;30000,00;1,93
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Budowa oświetlenia w całej gminie;;170000,00;10,96
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Projekt oświetlenia;Kamień;16352,30;1,05
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Budowa oświetlenia;Nowa Wieś Szlachecka;63764,56;4,11
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Budowa oświetlenia;Przeginia Narodowa;27650,72;1,78
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Modernizacja oświetlenia ul. Do Portu i Krakowskiej;Rusocice;20000,00;1,29
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Modernizacja oświetlenia;Rybna;66352,30;4,28
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Budowa oświetlenia ul. Grotowej;Wołowice;66352,30;4,28
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Projekt oświetlenia;Zagacie;10000,00;0,64
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Budowa oświetlenia ul. Widok;Zagacie;35000,00;2,26
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Nowe lampy na ul. Słonecznej;Czernichów;15000,00;0,97
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Projekt oświetlenia ul. Flisackiej;Czernichów;10000,00;0,64
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Projekt oświetlenia ul. Rodzinnej;Dąbrowa Szlachecka;29286,36;1,89
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Montaż lamp;Kamień;15996,40;1,03
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Rozbudowa i modernizacja oświetlenia;Przeginia Duchowna;28748,70;1,85
+inwestycja (zawarta w wydatkach);Oświetlenie;90015;Budowa oświetlenia ul. Grotowej (druga pula);Wołowice;20000,00;1,29
+inwestycja (zawarta w wydatkach);Środowisko;90095;Sprzęt i wyposażenie (gospodarka komunalna);;45000,00;2,90
+inwestycja (zawarta w wydatkach);Kultura i sport;92105;Sprzęt i wyposażenie (kultura);;15000,00;0,97
+inwestycja (zawarta w wydatkach);Kultura i sport;92109;Wyposażenie kuchni w świetlicy;Zagacie;21352,30;1,38
+inwestycja (zawarta w wydatkach);Kultura i sport;92116;Filia biblioteki i miejsce spotkań;Rusocice;748155,18;48,25
+inwestycja (zawarta w wydatkach);Kultura i sport;92195;Scena plenerowa z widownią;Dąbrowa Szlachecka;700000,00;45,14
+inwestycja (zawarta w wydatkach);Kultura i sport;92601;Projekt boiska treningowego LKS Sokół;Rybna;50000,00;3,22
+inwestycja (zawarta w wydatkach);Kultura i sport;92601;Projekt oświetlenia boiska;Czułówek;10000,00;0,64
+inwestycja (zawarta w wydatkach);Kultura i sport;92605;Budowa szatni sportowej;Czernichów;836000,00;53,91
+inwestycja (zawarta w wydatkach);Kultura i sport;92605;Modernizacja szatni LKS Start;Kamień;100000,00;6,45
+inwestycja (zawarta w wydatkach);Kultura i sport;92605;Projekt szatni sportowej z zapleczem;Rusocice;95000,00;6,13
+inwestycja (zawarta w wydatkach);Kultura i sport;92605;Budowa szatni sportowej z zapleczem;Rusocice;10000,00;0,64
+inwestycja (zawarta w wydatkach);Kultura i sport;92605;Wyposażenie szatni sportowej;Czernichów;100000,00;6,45
+inwestycja (zawarta w wydatkach);Kultura i sport;92695;Modernizacja Orlika;Wołowice;185000,00;11,93

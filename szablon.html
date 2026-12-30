@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Budżet gminy Czernichów 2027: na co idą pieniądze</title>
+<meta name="description" content="Projekt budżetu gminy Czernichów koło Krakowa na 2027 rok po ludzku: {{W_MLN}} wydatków, {{W_OS}} na mieszkańca. Szkoły, drogi, śmieci, inwestycje w Twojej miejscowości.">
+<meta property="og:title" content="Na co pójdą pieniądze gminy Czernichów w 2027 roku?">
+<meta property="og:description" content="{{W_OS}} na każdego mieszkańca. Zobacz, ile na szkoły, drogi i śmieci, i co powstanie w Twojej miejscowości.">
+<meta property="og:type" content="website"><meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://budzetczernichowa.vercel.app/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://budzetczernichowa.vercel.app/">
+<link rel="canonical" href="https://budzetczernichowa.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f2a600'/%3E%3Ccircle cx='16' cy='16' r='10.5' fill='none' stroke='%2315294b' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#wydatki">Przejdź do wydatków</a>
+<header class="hero"><div class="wrap">
+  <p class="kto">Budżet Czernichowa <span>Nieoficjalna strona dla mieszkańców gminy koło Krakowa</span></p>
+  <div class="hg">
+    <div class="ht">
+      <h1>Na co pójdą pieniądze gminy w&nbsp;2027&nbsp;roku?</h1>
+      <p class="lead">Gmina Czernichów planuje wydać <b>{{W_MLN}}</b>. To <b>{{W_OS}}</b> na każdego z&nbsp;{{LUDZIE}} mieszkańców.</p>
+      <p class="stan"><b>To projekt budżetu.</b> Wójt podpisał go 12 listopada 2026, a&nbsp;rada miała nad nim głosować 18&nbsp;grudnia. Kwoty w&nbsp;uchwalonej wersji mogą się trochę różnić.</p>
+    </div>
+    <figure>
+      <figcaption>Gdyby cały budżet wynosił 100&nbsp;zł</figcaption>
+      <div class="monety" aria-hidden="true">{{MONETY}}</div>
+    </figure>
+    <ul class="leg">{{LEGENDA}}</ul>
+  </div>
+</div></header>
+
+<div class="przel"><div class="wrap"><fieldset>
+  <legend>Pokaż kwoty</legend>
+  <label><input type="radio" name="j" value="os" checked><span>rocznie na osobę</span></label>
+  <label><input type="radio" name="j" value="mc"><span>miesięcznie na osobę</span></label>
+  <label><input type="radio" name="j" value="all"><span>cała gmina</span></label>
+</fieldset></div></div>
+
+<main>
+<section id="wydatki"><div class="wrap">
+  <h2>Na co idą pieniądze</h2>
+  <p class="int">Razem <span class="kw" data-v="{{V_W}}">{{W_OS}}</span> <span class="jed">na mieszkańca rocznie</span>. Dotknij pozycji, żeby zobaczyć, co się w&nbsp;niej mieści.</p>
+  <div class="lista">{{WYD}}</div>
+</div></section>
+
+<section id="dochody" class="tlo"><div class="wrap">
+  <h2>Skąd gmina ma pieniądze</h2>
+  <p class="int">Razem <span class="kw" data-v="{{V_D}}">{{D_OS}}</span> <span class="jed">na mieszkańca rocznie</span>. Ponad połowa to udział w&nbsp;podatku dochodowym mieszkańców.</p>
+  <ul class="lista dl">{{DOCH}}</ul>
+</div></section>
+
+<section id="deficyt"><div class="wrap">
+  <h2>Do planu brakuje {{DEF_MLN}}</h2>
+  <p class="int">Gmina chce wydać więcej, niż dostanie. Różnicę, czyli deficyt, pokryje kredytem i&nbsp;pieniędzmi, które zostały z&nbsp;poprzednich lat.</p>
+  <div class="por">
+    <div><p>Wydatki <b>{{W_MLN}}</b></p><div class="pas"><i class="wy" style="width:100%"></i></div></div>
+    <div><p>Skąd na to pieniądze</p><div class="pas"><i class="in" style="width:{{P_D}}"></i><i class="kr" style="width:{{P_K}}"></i><i class="os" style="width:{{P_O}}"></i></div>
+      <ul class="kl"><li><i class="in"></i>Dochody <b>{{D_MLN}}</b></li><li><i class="kr"></i>Nowy kredyt <b>9,4&nbsp;mln&nbsp;zł</b></li><li><i class="os"></i>Pieniądze z&nbsp;poprzednich lat <b>4,8&nbsp;mln&nbsp;zł</b></li></ul></div>
+  </div>
+  <p class="akapit">Większość deficytu bierze się z&nbsp;inwestycji ({{MAJ}}). Ale i&nbsp;codzienne wydatki, takie jak pensje, prąd i&nbsp;autobusy, mają być o&nbsp;2&nbsp;mln&nbsp;zł wyższe niż stałe dochody. W&nbsp;latach 2021–2025 było odwrotnie: stałe dochody wystarczały na codzienne wydatki i&nbsp;jeszcze zostawało. Gmina tłumaczy zmianę otwarciem żłobka, nową siedzibą pomocy społecznej, halą w&nbsp;Przegini Duchownej i&nbsp;wzrostem cen.</p>
+
+  <h3 class="h3">Dług gminy</h3>
+  <p class="int">Na koniec 2027 roku ma wynieść {{DL27}}, czyli {{DL27OS}} na mieszkańca. Rok wcześniej: {{DL26}}. Gmina planuje spłacić całość do 2045&nbsp;roku, jeśli nie weźmie kolejnych kredytów.</p>
+  <ul class="dlug" aria-label="Dług gminy na koniec roku, 2026–2045">{{DLUG}}</ul>
+  <details class="tab"><summary>Pokaż dług w&nbsp;tabeli</summary><table><thead><tr><th>Koniec roku<th>Dług<th>Na mieszkańca</thead><tbody>{{DTAB}}</tbody></table></details>
+</div></section>
+
+<section id="inwestycje" class="tlo"><div class="wrap">
+  <h2>Co powstanie w&nbsp;Twojej miejscowości</h2>
+  <p class="int">Na inwestycje i&nbsp;zakupy gmina przeznacza {{MAJ}}. Uwaga na słowo „projekt”: oznacza dokumentację, a&nbsp;nie budowę w&nbsp;2027&nbsp;roku.</p>
+  <div class="filtr"><label for="m">Miejscowość</label><select id="m"><option value="">Wszystkie</option>{{OPT}}</select><p id="ile" aria-live="polite"></p></div>
+  <ul class="inw" id="inw">{{INW}}</ul>
+  <button id="wiecej" type="button" hidden>Pokaż wszystkie</button>
+</div></section>
+
+<section id="warto"><div class="wrap">
+  <h2>Warto wiedzieć</h2>
+  <dl class="fakty">
+    <div><dt>Opłaty za śmieci nie wystarczają</dt><dd>Mieszkańcy wpłacą 5,3&nbsp;mln&nbsp;zł, a&nbsp;wywóz i&nbsp;obsługa odpadów mają kosztować 7&nbsp;mln&nbsp;zł. Projekt zapowiada decyzję o&nbsp;podniesieniu stawek, ale jeszcze jej nie uwzględnia.</dd></div>
+    <div><dt>Mieszkasz tu? Wpisz to w&nbsp;PIT</dt><dd>Od osoby z&nbsp;dochodem 80&nbsp;tys.&nbsp;zł rocznie gmina dostaje około 5&nbsp;600&nbsp;zł, o&nbsp;ile ta osoba poda w&nbsp;zeznaniu adres w&nbsp;gminie Czernichów. Podatek się od tego nie zmienia, zmienia się tylko to, która gmina dostaje jego część.</dd></div>
+    <div><dt>42&nbsp;zł z&nbsp;każdych 100 to pensje</dt><dd>Wynagrodzenia ze składkami to 57,4&nbsp;mln&nbsp;zł. Najwięcej osób zatrudniają szkoły i&nbsp;przedszkola.</dd></div>
+  </dl>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <h2>Skąd te liczby</h2>
+  <p>Wszystkie kwoty pochodzą z&nbsp;dokumentów opublikowanych przez gminę. Dokumenty to skany, więc liczby zostały przepisane, a&nbsp;ich sumy sprawdzone z&nbsp;uchwałą co do grosza. Nazwy uprościliśmy, a&nbsp;działy budżetu połączyliśmy w&nbsp;10&nbsp;grup. „Na mieszkańca” to kwota podzielona przez {{LUDZIE}} osób (GUS, 31&nbsp;grudnia 2025).</p>
+  <ul>
+    <li><a href="https://bip.malopolska.pl/api/files/4324928">Projekt uchwały budżetowej na 2027 rok</a> (PDF, druk nr 9)</li>
+    <li><a href="https://bip.malopolska.pl/api/files/4324929">Wieloletnia prognoza finansowa 2027–2045</a> (PDF, druk nr 10)</li>
+    <li><a href="https://bdl.stat.gov.pl/">Bank Danych Lokalnych GUS</a> (liczba mieszkańców)</li>
+    <li><a href="budzet-2027.csv" download>Pobierz dane z&nbsp;tej strony</a> (CSV, otworzysz w&nbsp;Excelu)</li>
+    <li><a href="https://github.com/wkumik/budzetczernichowa/issues">Zgłoś błąd</a></li>
+  </ul>
+  <p>To niezależna strona obywatelska. Nie prowadzi jej Urząd Gminy Czernichów. Dotyczy gminy Czernichów w&nbsp;powiecie krakowskim, a&nbsp;nie gminy o&nbsp;tej samej nazwie w&nbsp;powiecie żywieckim. Nie ma tu ciasteczek ani śledzenia odwiedzin.</p>
+</div></footer>
+<script>window.LUDZIE={{NL}}</script><script src="app.js"></script>
+</body></html>
