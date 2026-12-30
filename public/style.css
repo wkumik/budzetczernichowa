@@ -82,9 +82,26 @@ section{padding:72px 0;scroll-margin-top:50px}
 table{border-collapse:collapse;margin-top:14px;font-variant-numeric:tabular-nums}
 th,td{text-align:right;padding:6px 24px 6px 0;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
 
-.filtr{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:26px}
-.filtr label{font-weight:700}
-select{font:inherit;color:inherit;padding:10px 14px;border:2px solid var(--ink);border-radius:8px;background:#fff;min-width:15em}
+.co{background:var(--ink)}.iw{background:#8fb0dc}
+.por26{border-top:1px solid var(--line);margin-top:14px}
+.por26>li{display:grid;grid-template-columns:1fr auto;gap:2px 24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.por26 h3{font-size:1.25rem;font-weight:700;line-height:1.25}
+.zm{white-space:nowrap;color:var(--ink2)}.zm .kw{font-weight:720;color:var(--ink);font-size:1.25rem}
+.lata{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto;gap:5px 14px;align-items:center;margin-top:8px;font-variant-numeric:tabular-nums}
+.lata .kw{text-align:right;white-space:nowrap}
+.pas2{display:flex;gap:2px;height:14px}.pas2 i{min-width:2px}.pas2 i:last-child{border-radius:0 4px 4px 0}
+.por26 small{grid-column:1/-1;margin-top:6px}
+.razem{border-top:0;margin-top:4px}.razem+.por26{border-top:0;margin-top:0}.prz{margin-top:8px}.por26+.tab{margin-top:18px}.razem h3{font-size:1.35rem}.razem .pas2{height:24px}
+.prz{overflow-x:auto}
+.filtr{margin-top:26px;padding:0;gap:8px}
+.filtr legend{float:none;display:block;font-weight:700;font-size:1.2rem;margin-bottom:12px}
+.filtr input{position:absolute;opacity:0}
+.filtr span{display:block;padding:8px 15px;border:2px solid var(--line);border-radius:99px;cursor:pointer;background:#fff}
+.filtr span b{font-weight:400;color:var(--ink2);margin-left:3px}
+.filtr span:hover{border-color:var(--ink)}
+.filtr input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}.filtr input:checked+span b{color:#fff}
+.filtr input:focus-visible+span{outline:3px solid var(--c1);outline-offset:2px}
+#ile{margin-top:20px;font-weight:700}
 .inw{margin-top:18px;border-top:1px solid var(--line)}
 .inw li{display:grid;grid-template-columns:1fr auto;gap:20px;padding:12px 0;border-bottom:1px solid var(--line)}
 .inw li[hidden]{display:none}
@@ -93,7 +110,7 @@ mark{background:#ffe7a8;color:var(--ink);padding:1px 8px;border-radius:4px;margi
 button{font:inherit;font-weight:700;color:#fff;background:var(--ink);border:0;border-radius:8px;padding:12px 22px;margin-top:22px;cursor:pointer}
 button:hover{background:#24406f}
 
-.fakty{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:30px}
+.fakty{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;margin-top:30px}
 dt{font-size:1.35rem;font-weight:720;line-height:1.25;margin-bottom:10px}
 footer{background:var(--ink);color:#fff;padding:60px 0 72px}
 footer p{max-width:42em;margin-top:14px}footer ul{margin:20px 0}footer li{padding:5px 0}
@@ -102,11 +119,12 @@ footer p{max-width:42em;margin-top:14px}footer ul{margin:20px 0}footer li{paddin
  body{font-size:1.0625rem}.wrap{padding:0 18px}
  .hg{display:flex;flex-direction:column;gap:32px;align-items:stretch}.leg{align-self:auto}.monety,figcaption{margin-left:0}.kto{margin-bottom:28px}.kto span{display:block;margin:0}
  .lead{font-size:1.25rem}section{padding:52px 0}.fakty{grid-template-columns:1fr;gap:28px}
- legend{display:none}fieldset{flex-wrap:nowrap;gap:2px;justify-content:space-between}
+ .przel legend{display:none}.przel fieldset{flex-wrap:nowrap;gap:2px;justify-content:space-between}
+ .filtr{gap:7px}.filtr span{padding:7px 12px;font-size:1rem}
  .przel span{padding:6px 11px;font-size:.95rem;line-height:1.2;text-align:center}
  .lista summary .kw,.dl .kw{font-size:1.3rem}.lista h3{font-size:1.2rem}
  .lista summary,.dl>li,.lista ul li{gap:4px 14px}.w ul{padding-left:14px}
- .dlug{gap:2px;height:210px}select{width:100%}
+ .dlug{gap:2px;height:210px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.przel{position:static}}

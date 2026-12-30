@@ -53,7 +53,19 @@
   <ul class="lista dl">{{DOCH}}</ul>
 </div></section>
 
-<section id="deficyt"><div class="wrap">
+<section id="porownanie"><div class="wrap">
+  <h2>Co się zmienia względem 2026&nbsp;roku</h2>
+  <p class="int">Wydatki spadają o <span class="kw" data-v="{{V_MNIEJ}}">{{MNIEJ}}</span> <span class="jed">na mieszkańca rocznie</span>, ale tylko dlatego, że gmina mniej buduje. Codzienne wydatki, takie jak pensje, prąd i&nbsp;autobusy, rosną o <span class="kw" data-v="{{V_COD}}">{{COD}}</span>.</p>
+  <ul class="kl"><li><i class="co"></i>Codzienne wydatki</li><li><i class="iw"></i>Inwestycje i&nbsp;zakupy</li></ul>
+  <ul class="por26 razem">{{POR_R}}</ul>
+  <ul class="por26">{{POR_G}}</ul>
+  <details class="tab"><summary>Pokaż wydatki w&nbsp;tabeli</summary><div class="prz"><table><thead><tr><th>Grupa<th>Codzienne 2026<th>Codzienne 2027<th>Inwestycje 2026<th>Inwestycje 2027</thead><tbody>{{POR_T}}</tbody></table></div></details>
+  <h3 class="h3">A&nbsp;dochody?</h3>
+  <ul class="por26">{{POR_D}}</ul>
+  <p class="akapit">Porównujemy oba budżety z&nbsp;dnia uchwalenia. Plan na 2026&nbsp;rok zmieniał się później wiele razy: na codzienne wydatki miało wystarczyć {{PLAN26}}, a&nbsp;gmina spodziewa się wydać {{PW26}}. Od tej kwoty wzrost w&nbsp;2027&nbsp;roku wynosi {{WZR_PW}}. Kwoty nie uwzględniają wzrostu cen, a&nbsp;oba lata dzielimy przez tę samą liczbę mieszkańców.</p>
+</div></section>
+
+<section id="deficyt" class="tlo"><div class="wrap">
   <h2>Do planu brakuje {{DEF_MLN}}</h2>
   <p class="int">Gmina chce wydać więcej, niż dostanie. Różnicę, czyli deficyt, pokryje kredytem i&nbsp;pieniędzmi, które zostały z&nbsp;poprzednich lat.</p>
   <div class="por">
@@ -61,7 +73,7 @@
     <div><p>Skąd na to pieniądze</p><div class="pas"><i class="in" style="width:{{P_D}}"></i><i class="kr" style="width:{{P_K}}"></i><i class="os" style="width:{{P_O}}"></i></div>
       <ul class="kl"><li><i class="in"></i>Dochody <b>{{D_MLN}}</b></li><li><i class="kr"></i>Nowy kredyt <b>{{KR_MLN}}</b></li><li><i class="os"></i>Pieniądze z&nbsp;poprzednich lat <b>{{OSZ_MLN}}</b></li></ul></div>
   </div>
-  <p class="akapit">Większość deficytu bierze się z&nbsp;inwestycji ({{MAJ}}). Ale i&nbsp;codzienne wydatki, takie jak pensje, prąd i&nbsp;autobusy, mają być o&nbsp;{{BRAK_B}} wyższe niż stałe dochody. W&nbsp;latach 2021–2025 było odwrotnie: stałe dochody wystarczały na codzienne wydatki i&nbsp;jeszcze zostawało. W&nbsp;uzasadnieniu projektu gmina tłumaczyła zmianę otwarciem żłobka, nową siedzibą pomocy społecznej, halą w&nbsp;Przegini Duchownej i&nbsp;wzrostem cen.</p>
+  <p class="akapit">Większość deficytu bierze się z&nbsp;inwestycji ({{MAJ}}). Ale i&nbsp;codzienne wydatki, takie jak pensje, prąd i&nbsp;autobusy, mają być o&nbsp;{{BRAK_B}} wyższe niż stałe dochody. Plan na 2026&nbsp;rok też miał taką dziurę. W&nbsp;latach 2021–2025 było odwrotnie: stałe dochody wystarczały na codzienne wydatki i&nbsp;jeszcze zostawało. W&nbsp;uzasadnieniu projektu gmina tłumaczyła zmianę otwarciem żłobka, nową siedzibą pomocy społecznej, halą w&nbsp;Przegini Duchownej i&nbsp;wzrostem cen.</p>
 
   <h3 class="h3">Dług gminy</h3>
   <p class="int">Na koniec 2027 roku ma wynieść {{DL27}}, czyli {{DL27OS}} na mieszkańca. Rok wcześniej: {{DL26}}. Gmina planuje spłacić całość do 2045&nbsp;roku, jeśli nie weźmie kolejnych kredytów.</p>
@@ -69,15 +81,16 @@
   <details class="tab"><summary>Pokaż dług w&nbsp;tabeli</summary><table><thead><tr><th>Koniec roku<th>Dług<th>Na mieszkańca</thead><tbody>{{DTAB}}</tbody></table></details>
 </div></section>
 
-<section id="inwestycje" class="tlo"><div class="wrap">
+<section id="inwestycje"><div class="wrap">
   <h2>Co powstanie w&nbsp;Twojej miejscowości</h2>
   <p class="int">Na inwestycje i&nbsp;zakupy gmina przeznacza {{MAJ}}. Uwaga na słowo „projekt”: oznacza dokumentację, a&nbsp;nie budowę w&nbsp;2027&nbsp;roku.</p>
-  <div class="filtr"><label for="m">Miejscowość</label><select id="m"><option value="">Wszystkie</option>{{OPT}}</select><p id="ile" aria-live="polite"></p></div>
+  <fieldset class="filtr"><legend>Wybierz swoją miejscowość</legend>{{OPT}}</fieldset>
+  <p id="ile" aria-live="polite"></p>
   <ul class="inw" id="inw">{{INW}}</ul>
   <button id="wiecej" type="button" hidden>Pokaż wszystkie</button>
 </div></section>
 
-<section id="warto"><div class="wrap">
+<section id="warto" class="tlo"><div class="wrap">
   <h2>Warto wiedzieć</h2>
   <dl class="fakty">
     <div><dt>Opłaty za śmieci nie wystarczają</dt><dd>Od 1&nbsp;stycznia 2027 opłata wynosi 39&nbsp;zł miesięcznie od osoby. Kto kompostuje, płaci 10&nbsp;zł mniej od całego gospodarstwa. Mieszkańcy wpłacą razem 6,5&nbsp;mln&nbsp;zł, a&nbsp;wywóz i&nbsp;obsługa odpadów mają kosztować 7&nbsp;mln&nbsp;zł.</dd></div>
@@ -93,6 +106,7 @@
   <p>Wszystkie kwoty pochodzą z&nbsp;dokumentów opublikowanych przez gminę. Sumy sprawdziliśmy z&nbsp;uchwałą co do grosza. Nazwy uprościliśmy, a&nbsp;działy budżetu połączyliśmy w&nbsp;10&nbsp;grup. „Na mieszkańca” to kwota podzielona przez {{LUDZIE}} osób (GUS, 31&nbsp;grudnia 2025).</p>
   <ul>
     <li><a href="https://bip.malopolska.pl/api/files/4334480">Uchwała budżetowa na 2027 rok</a> (PDF, nr XXXIII.473.2026)</li>
+    <li><a href="https://bip.malopolska.pl/ugczernichow,m,471536,uchwala-budzetowa.html">Uchwała budżetowa na 2026 rok</a> (nr XXI.285.2025, do porównania)</li>
     <li><a href="https://bip.malopolska.pl/api/files/4334465">Wieloletnia prognoza finansowa 2027–2045</a> (PDF, nr XXXIII.474.2026)</li>
     <li><a href="https://bip.malopolska.pl/api/files/4334475">Wyniki głosowań z&nbsp;sesji 18&nbsp;grudnia 2026</a> (DOCX)</li>
     <li><a href="https://bip.malopolska.pl/api/files/4324928">Projekt budżetu z&nbsp;listopada 2026</a> (PDF, do porównania)</li>

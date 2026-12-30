@@ -3,6 +3,7 @@
 Nieoficjalna strona, która pokazuje budżet gminy Czernichów (powiat krakowski) po ludzku: https://budzetczernichowa.vercel.app
 
 - `dane.py`: kwoty przepisane z uchwały budżetowej na 2027 r. (nr XXXIII.473.2026) i WPF (nr XXXIII.474.2026)
+- `dane2026.py`: budżet na 2026 r. z dnia uchwalenia (nr XXI.285.2025), do porównania
 - `sprawdz.py`: porównuje wszystkie sumy z dokumentem, co do grosza
 - `szablon.html` + `build.py`: tworzą `public/index.html` i `public/budzet-2027.csv`
 

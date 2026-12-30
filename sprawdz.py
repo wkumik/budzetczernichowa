@@ -1,4 +1,5 @@
 from dane import *
+from dane2026 import *
 def sprawdz():
     zle=[]
     def eq(n,a,b):
@@ -19,5 +20,13 @@ def sprawdz():
     d=D(DLUG[2027])
     for y,s in SPLATY.items(): d-=D(s)
     eq('dług po 2045',d,0)
+    # --- 2026
+    eq('2026 wydatki',sum(D(a) for a,_ in ROZ26.values()),WYDATKI26); eq('2026 bieżące',sum(D(b) for _,b in ROZ26.values()),BIEZACE26)
+    for d,s in DZIALY26.items(): eq(f'2026 dział {d}',sum(D(a) for r,(a,_) in ROZ26.items() if r[:3]==d),s)
+    eq('2026 bieżące+majątkowe',BIEZACE26+MAJATKOWE26,WYDATKI26); eq('2026 deficyt',WYDATKI26-DOCHODY26,DEFICYT26)
+    eq('2026 dotacje na inwestycje',sum(D(x) for x in DOCH26[1][2])+D(DOCH26[6][2][0]),'31277978.61')
+    gr={d for g in WYD for d in g[4]}|set(GRUPA_DODATKOWA)
+    assert set(DZIALY26)<=gr,set(DZIALY26)-gr
+    assert {r[0] for r in DOCH26}<={r[0] for r in DOCH}
     return zle
 if __name__=='__main__': print('\n'.join(sprawdz()) or 'Wszystkie sumy zgodne.')

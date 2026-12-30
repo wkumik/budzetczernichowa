@@ -1,88 +1,88 @@
-﻿rodzaj;grupa;kod rozdziału;nazwa;miejscowość;kwota zł;na mieszkańca zł
-wydatek;Szkoły i przedszkola;80101;Szkoły podstawowe;;31672601,30;2042,47
-wydatek;Szkoły i przedszkola;80104;Przedszkola;;11619239,00;749,29
-wydatek;Szkoły i przedszkola;80150;Wsparcie uczniów ze szczególnymi potrzebami w szkołach;;3638816,00;234,66
-wydatek;Szkoły i przedszkola;80149;Wsparcie dzieci ze szczególnymi potrzebami w przedszkolach;;2704596,00;174,41
-wydatek;Szkoły i przedszkola;80107;Świetlice szkolne;;2426074,00;156,45
-wydatek;Szkoły i przedszkola;80113;Dowożenie uczniów do szkół;;1265500,00;81,61
-wydatek;Szkoły i przedszkola;80148;Stołówki;;711013,00;45,85
-wydatek;Szkoły i przedszkola;80103;Zerówki w szkołach;;662327,00;42,71
-wydatek;Szkoły i przedszkola;80195;Pozostałe wydatki na oświatę;;288709,00;18,62
-wydatek;Szkoły i przedszkola;80146;Szkolenia nauczycieli;;193492,00;12,48
-wydatek;Szkoły i przedszkola;85406;Poradnie psychologiczno-pedagogiczne;;82550,00;5,32
-wydatek;Rodzina, zdrowie i pomoc społeczna;85502;Świadczenia rodzinne i alimenty;;5339906,00;344,35
-wydatek;Rodzina, zdrowie i pomoc społeczna;85219;Ośrodek Pomocy Społecznej;;5308004,89;342,30
-wydatek;Rodzina, zdrowie i pomoc społeczna;85516;Żłobek i opieka nad dziećmi do 3 lat;;2779210,00;179,22
-wydatek;Rodzina, zdrowie i pomoc społeczna;85202;Pobyt mieszkańców w domach pomocy społecznej;;2201000,00;141,94
-wydatek;Rodzina, zdrowie i pomoc społeczna;85395;Projekty społeczne;;2043240,82;131,76
-wydatek;Rodzina, zdrowie i pomoc społeczna;85216;Zasiłki stałe;;549639,00;35,44
-wydatek;Rodzina, zdrowie i pomoc społeczna;85504;Wspieranie rodzin;;425331,00;27,43
-wydatek;Rodzina, zdrowie i pomoc społeczna;85228;Usługi opiekuńcze w domu;;366937,00;23,66
-wydatek;Rodzina, zdrowie i pomoc społeczna;85230;Dożywianie;;316000,00;20,38
-wydatek;Rodzina, zdrowie i pomoc społeczna;85154;Przeciwdziałanie alkoholizmowi;;300000,00;19,35
-wydatek;Rodzina, zdrowie i pomoc społeczna;85508;Rodziny zastępcze;;300000,00;19,35
-wydatek;Rodzina, zdrowie i pomoc społeczna;85510;Placówki opiekuńczo-wychowawcze;;200000,00;12,90
-wydatek;Rodzina, zdrowie i pomoc społeczna;85295;Pozostała pomoc społeczna;;197230,00;12,72
-wydatek;Rodzina, zdrowie i pomoc społeczna;85214;Zasiłki okresowe i celowe;;184838,00;11,92
-wydatek;Rodzina, zdrowie i pomoc społeczna;85203;Ośrodki wsparcia;;102569,00;6,61
-wydatek;Rodzina, zdrowie i pomoc społeczna;85205;Przeciwdziałanie przemocy domowej;;53399,00;3,44
-wydatek;Rodzina, zdrowie i pomoc społeczna;85513;Składki zdrowotne opiekunów i rodzin;;43023,00;2,77
-wydatek;Rodzina, zdrowie i pomoc społeczna;85213;Składki zdrowotne osób na zasiłkach;;42473,00;2,74
-wydatek;Rodzina, zdrowie i pomoc społeczna;85153;Zwalczanie narkomanii;;20000,00;1,29
-wydatek;Rodzina, zdrowie i pomoc społeczna;85158;Izby wytrzeźwień;;8000,00;0,52
-wydatek;Rodzina, zdrowie i pomoc społeczna;85215;Dodatki mieszkaniowe;;7000,00;0,45
-wydatek;Rodzina, zdrowie i pomoc społeczna;85515;Koordynacja świadczeń z innymi krajami;;5000,00;0,32
-wydatek;Drogi i autobusy;60004;Autobusy;;7149980,00;461,08
-wydatek;Drogi i autobusy;60016;Drogi gminne;;6143688,31;396,19
-wydatek;Drogi i autobusy;60014;Drogi powiatowe;;2659487,84;171,50
-wydatek;Drogi i autobusy;60013;Droga wojewódzka 780;;152500,00;9,83
-wydatek;Drogi i autobusy;60020;Przystanki;;60000,00;3,87
-wydatek;Urząd i administracja;75023;Urząd Gminy;;11748838,00;757,65
-wydatek;Urząd i administracja;75085;Wspólna obsługa jednostek gminy;;1987304,00;128,16
-wydatek;Urząd i administracja;75095;Pozostałe wydatki administracji;;853456,80;55,04
-wydatek;Urząd i administracja;75011;Zadania zlecone przez państwo;;717086,00;46,24
-wydatek;Urząd i administracja;75022;Rada Gminy;;345100,00;22,25
-wydatek;Urząd i administracja;75075;Promocja gminy;;101000,00;6,51
-wydatek;Urząd i administracja;75101;Rejestr wyborców;;3200,00;0,21
-wydatek;Urząd i administracja;75224;Kwalifikacja wojskowa;;2000,00;0,13
-wydatek;Urząd i administracja;75281;Ochrona ludności i obrona cywilna;;800,00;0,05
-wydatek;Urząd i administracja;75212;Pozostałe wydatki obronne;;500,00;0,03
-wydatek;Śmieci, oświetlenie i środowisko;90002;Śmieci;;10858425,19;700,23
-wydatek;Śmieci, oświetlenie i środowisko;90015;Oświetlenie ulic;;1740503,64;112,24
-wydatek;Śmieci, oświetlenie i środowisko;90001;Zatrzymywanie deszczówki;;1547511,09;99,79
-wydatek;Śmieci, oświetlenie i środowisko;90095;Pozostałe wydatki komunalne;;641451,00;41,37
-wydatek;Śmieci, oświetlenie i środowisko;90005;Ochrona powietrza;;507120,00;32,70
-wydatek;Śmieci, oświetlenie i środowisko;90013;Schronisko i opieka nad zwierzętami;;270000,00;17,41
-wydatek;Śmieci, oświetlenie i środowisko;90026;Inne działania związane z odpadami;;250000,00;16,12
-wydatek;Śmieci, oświetlenie i środowisko;90004;Zieleń;;192607,20;12,42
-wydatek;Śmieci, oświetlenie i środowisko;90003;Sprzątanie miejsc publicznych;;180736,24;11,66
-wydatek;Kultura, sport i turystyka;92116;Biblioteki;;1872784,18;120,77
-wydatek;Kultura, sport i turystyka;92605;Sport;;1571300,00;101,33
-wydatek;Kultura, sport i turystyka;92695;Nowe miejsca do sportu i rekreacji;;1100934,00;71,00
-wydatek;Kultura, sport i turystyka;92601;Boiska i obiekty sportowe;;248743,78;16,04
-wydatek;Kultura, sport i turystyka;92105;Wydarzenia i zadania kulturalne;;226500,00;14,61
-wydatek;Kultura, sport i turystyka;92195;Pozostała kultura;;140620,00;9,07
-wydatek;Kultura, sport i turystyka;92503;Pomniki przyrody;;65000,00;4,19
-wydatek;Kultura, sport i turystyka;63003;Turystyka;;31000,00;2,00
-wydatek;Kultura, sport i turystyka;92109;Świetlica w Zagaciu;;21352,30;1,38
-wydatek;Grunty, budynki, woda i kanalizacja;70005;Grunty i budynki gminne;;2556112,16;164,84
-wydatek;Grunty, budynki, woda i kanalizacja;01044;Kanalizacja;;1903514,00;122,75
-wydatek;Grunty, budynki, woda i kanalizacja;01008;Rowy i ochrona przed powodzią;;343700,00;22,16
-wydatek;Grunty, budynki, woda i kanalizacja;01095;Drogi do pól i sprawy rolnictwa;;339000,00;21,86
-wydatek;Grunty, budynki, woda i kanalizacja;70007;Mieszkania gminne;;307300,00;19,82
-wydatek;Grunty, budynki, woda i kanalizacja;01043;Wodociągi;;100000,00;6,45
-wydatek;Grunty, budynki, woda i kanalizacja;71004;Plany zagospodarowania;;75000,00;4,84
-wydatek;Grunty, budynki, woda i kanalizacja;71035;Cmentarze;;75000,00;4,84
-wydatek;Grunty, budynki, woda i kanalizacja;02095;Lasy;;38000,00;2,45
-wydatek;Grunty, budynki, woda i kanalizacja;01030;Izby rolnicze;;22334,00;1,44
-wydatek;Grunty, budynki, woda i kanalizacja;70095;Pozostałe;;12000,00;0,77
-wydatek;Odsetki od długu;75702;Odsetki od kredytów i pożyczek;;2800000,00;180,56
-wydatek;Straż pożarna i bezpieczeństwo;75412;Ochotnicze straże pożarne;;2198743,96;141,79
-wydatek;Straż pożarna i bezpieczeństwo;75421;Zarządzanie kryzysowe;;150000,00;9,67
-wydatek;Straż pożarna i bezpieczeństwo;75411;Wsparcie Państwowej Straży Pożarnej;;40000,00;2,58
-wydatek;Straż pożarna i bezpieczeństwo;75414;Obrona cywilna;;25000,00;1,61
-wydatek;Straż pożarna i bezpieczeństwo;75405;Wsparcie Policji;;6000,00;0,39
-wydatek;Rezerwy;75818;Rezerwa ogólna i celowe;;1538930,06;99,24
+﻿rodzaj;grupa;kod rozdziału;nazwa;miejscowość;kwota zł;na mieszkańca zł;kwota 2026 zł
+wydatek;Szkoły i przedszkola;80101;Szkoły podstawowe;;31672601,30;2042,47;37449756,00
+wydatek;Szkoły i przedszkola;80104;Przedszkola;;11619239,00;749,29;12190521,10
+wydatek;Szkoły i przedszkola;80150;Wsparcie uczniów ze szczególnymi potrzebami w szkołach;;3638816,00;234,66;3085752,00
+wydatek;Szkoły i przedszkola;80149;Wsparcie dzieci ze szczególnymi potrzebami w przedszkolach;;2704596,00;174,41;2703418,00
+wydatek;Szkoły i przedszkola;80107;Świetlice szkolne;;2426074,00;156,45;2119222,00
+wydatek;Szkoły i przedszkola;80113;Dowożenie uczniów do szkół;;1265500,00;81,61;1097183,00
+wydatek;Szkoły i przedszkola;80148;Stołówki;;711013,00;45,85;609209,00
+wydatek;Szkoły i przedszkola;80103;Zerówki w szkołach;;662327,00;42,71;721126,00
+wydatek;Szkoły i przedszkola;80195;Pozostałe wydatki na oświatę;;288709,00;18,62;452844,13
+wydatek;Szkoły i przedszkola;80146;Szkolenia nauczycieli;;193492,00;12,48;180421,00
+wydatek;Szkoły i przedszkola;85406;Poradnie psychologiczno-pedagogiczne;;82550,00;5,32;75140,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85502;Świadczenia rodzinne i alimenty;;5339906,00;344,35;4522345,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85219;Ośrodek Pomocy Społecznej;;5308004,89;342,30;2469848,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85516;Żłobek i opieka nad dziećmi do 3 lat;;2779210,00;179,22;7700000,20
+wydatek;Rodzina, zdrowie i pomoc społeczna;85202;Pobyt mieszkańców w domach pomocy społecznej;;2201000,00;141,94;1901000,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85395;Projekty społeczne;;2043240,82;131,76;1932546,54
+wydatek;Rodzina, zdrowie i pomoc społeczna;85216;Zasiłki stałe;;549639,00;35,44;651042,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85504;Wspieranie rodzin;;425331,00;27,43;323161,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85228;Usługi opiekuńcze w domu;;366937,00;23,66;283573,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85230;Dożywianie;;316000,00;20,38;165192,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85154;Przeciwdziałanie alkoholizmowi;;300000,00;19,35;296000,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85508;Rodziny zastępcze;;300000,00;19,35;300000,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85510;Placówki opiekuńczo-wychowawcze;;200000,00;12,90;250000,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85295;Pozostała pomoc społeczna;;197230,00;12,72;137286,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85214;Zasiłki okresowe i celowe;;184838,00;11,92;262826,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85203;Ośrodki wsparcia;;102569,00;6,61;0,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85205;Przeciwdziałanie przemocy domowej;;53399,00;3,44;56000,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85513;Składki zdrowotne opiekunów i rodzin;;43023,00;2,77;37607,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85213;Składki zdrowotne osób na zasiłkach;;42473,00;2,74;70161,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85153;Zwalczanie narkomanii;;20000,00;1,29;20000,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85158;Izby wytrzeźwień;;8000,00;0,52;8000,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85215;Dodatki mieszkaniowe;;7000,00;0,45;6000,00
+wydatek;Rodzina, zdrowie i pomoc społeczna;85515;Koordynacja świadczeń z innymi krajami;;5000,00;0,32;35000,00
+wydatek;Drogi i autobusy;60004;Autobusy;;7149980,00;461,08;5767477,00
+wydatek;Drogi i autobusy;60016;Drogi gminne;;6143688,31;396,19;10015648,13
+wydatek;Drogi i autobusy;60014;Drogi powiatowe;;2659487,84;171,50;4980000,00
+wydatek;Drogi i autobusy;60013;Droga wojewódzka 780;;152500,00;9,83;745924,07
+wydatek;Drogi i autobusy;60020;Przystanki;;60000,00;3,87;43651,66
+wydatek;Urząd i administracja;75023;Urząd Gminy;;11748838,00;757,65;10703466,06
+wydatek;Urząd i administracja;75085;Wspólna obsługa jednostek gminy;;1987304,00;128,16;1704700,00
+wydatek;Urząd i administracja;75095;Pozostałe wydatki administracji;;853456,80;55,04;821800,00
+wydatek;Urząd i administracja;75011;Zadania zlecone przez państwo;;717086,00;46,24;708708,00
+wydatek;Urząd i administracja;75022;Rada Gminy;;345100,00;22,25;336100,00
+wydatek;Urząd i administracja;75075;Promocja gminy;;101000,00;6,51;121000,00
+wydatek;Urząd i administracja;75101;Rejestr wyborców;;3200,00;0,21;3100,00
+wydatek;Urząd i administracja;75224;Kwalifikacja wojskowa;;2000,00;0,13;0,00
+wydatek;Urząd i administracja;75281;Ochrona ludności i obrona cywilna;;800,00;0,05;0,00
+wydatek;Urząd i administracja;75212;Pozostałe wydatki obronne;;500,00;0,03;2370,00
+wydatek;Śmieci, oświetlenie i środowisko;90002;Śmieci;;10858425,19;700,23;10988372,55
+wydatek;Śmieci, oświetlenie i środowisko;90015;Oświetlenie ulic;;1740503,64;112,24;1699719,71
+wydatek;Śmieci, oświetlenie i środowisko;90001;Zatrzymywanie deszczówki;;1547511,09;99,79;0,00
+wydatek;Śmieci, oświetlenie i środowisko;90095;Pozostałe wydatki komunalne;;641451,00;41,37;289000,00
+wydatek;Śmieci, oświetlenie i środowisko;90005;Ochrona powietrza;;507120,00;32,70;460180,28
+wydatek;Śmieci, oświetlenie i środowisko;90013;Schronisko i opieka nad zwierzętami;;270000,00;17,41;0,00
+wydatek;Śmieci, oświetlenie i środowisko;90026;Inne działania związane z odpadami;;250000,00;16,12;50000,00
+wydatek;Śmieci, oświetlenie i środowisko;90004;Zieleń;;192607,20;12,42;130500,00
+wydatek;Śmieci, oświetlenie i środowisko;90003;Sprzątanie miejsc publicznych;;180736,24;11,66;166273,04
+wydatek;Kultura, sport i turystyka;92116;Biblioteki;;1872784,18;120,77;873777,00
+wydatek;Kultura, sport i turystyka;92605;Sport;;1571300,00;101,33;637700,00
+wydatek;Kultura, sport i turystyka;92695;Nowe miejsca do sportu i rekreacji;;1100934,00;71,00;138729,36
+wydatek;Kultura, sport i turystyka;92601;Boiska i obiekty sportowe;;248743,78;16,04;296230,11
+wydatek;Kultura, sport i turystyka;92105;Wydarzenia i zadania kulturalne;;226500,00;14,61;196000,00
+wydatek;Kultura, sport i turystyka;92195;Pozostała kultura;;140620,00;9,07;88000,00
+wydatek;Kultura, sport i turystyka;92503;Pomniki przyrody;;65000,00;4,19;100000,00
+wydatek;Kultura, sport i turystyka;63003;Turystyka;;31000,00;2,00;26000,00
+wydatek;Kultura, sport i turystyka;92109;Świetlica w Zagaciu;;21352,30;1,38;0,00
+wydatek;Grunty, budynki, woda i kanalizacja;70005;Grunty i budynki gminne;;2556112,16;164,84;4587261,28
+wydatek;Grunty, budynki, woda i kanalizacja;01044;Kanalizacja;;1903514,00;122,75;10728744,50
+wydatek;Grunty, budynki, woda i kanalizacja;01008;Rowy i ochrona przed powodzią;;343700,00;22,16;705125,75
+wydatek;Grunty, budynki, woda i kanalizacja;01095;Drogi do pól i sprawy rolnictwa;;339000,00;21,86;342600,00
+wydatek;Grunty, budynki, woda i kanalizacja;70007;Mieszkania gminne;;307300,00;19,82;62000,00
+wydatek;Grunty, budynki, woda i kanalizacja;01043;Wodociągi;;100000,00;6,45;85000,00
+wydatek;Grunty, budynki, woda i kanalizacja;71004;Plany zagospodarowania;;75000,00;4,84;190000,00
+wydatek;Grunty, budynki, woda i kanalizacja;71035;Cmentarze;;75000,00;4,84;32500,00
+wydatek;Grunty, budynki, woda i kanalizacja;02095;Lasy;;38000,00;2,45;14000,00
+wydatek;Grunty, budynki, woda i kanalizacja;01030;Izby rolnicze;;22334,00;1,44;28000,00
+wydatek;Grunty, budynki, woda i kanalizacja;70095;Pozostałe;;12000,00;0,77;12000,00
+wydatek;Odsetki od długu;75702;Odsetki od kredytów i pożyczek;;2800000,00;180,56;2850000,00
+wydatek;Straż pożarna i bezpieczeństwo;75412;Ochotnicze straże pożarne;;2198743,96;141,79;2400517,10
+wydatek;Straż pożarna i bezpieczeństwo;75421;Zarządzanie kryzysowe;;150000,00;9,67;110000,00
+wydatek;Straż pożarna i bezpieczeństwo;75411;Wsparcie Państwowej Straży Pożarnej;;40000,00;2,58;38000,00
+wydatek;Straż pożarna i bezpieczeństwo;75414;Obrona cywilna;;25000,00;1,61;10000,00
+wydatek;Straż pożarna i bezpieczeństwo;75405;Wsparcie Policji;;6000,00;0,39;10000,00
+wydatek;Rezerwy;75818;Rezerwa ogólna i celowe;;1538930,06;99,24;1781746,40
 dochód;Część Twojego podatku PIT;;Część Twojego podatku PIT;;70885368,00;4571,19
 dochód;Podatek od nieruchomości;;Podatek od nieruchomości;;10100000,00;651,32
 dochód;Dotacje na inwestycje;;Dotacje na inwestycje;;9281839,47;598,56

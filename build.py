@@ -1,11 +1,13 @@
 """Buduje public/index.html i public/budzet-2027.csv. Przerywa, jeśli sumy nie zgadzają się z uchwałą."""
 import csv, html, sys
+from decimal import ROUND_HALF_UP
 from dane import *
+from dane2026 import *
 from sprawdz import sprawdz
 if (z:=sprawdz()): sys.exit('\n'.join(z))
 N='\u00a0'; e=html.escape
 def lk(x,m=0):
-    s=f'{x:,.{m}f}'.replace(',',N).replace('.',','); return s
+    s=f'{D(x).quantize(D(1).scaleb(-m),ROUND_HALF_UP):,.{m}f}'.replace(',',N).replace('.',','); return s
 def os(x):                       # na mieszkańca rocznie
     v=D(x)/MIESZKANCY; return lk(v,0 if v>=10 else 2)+N+'zł'
 def mln(x):
@@ -49,13 +51,42 @@ dtab=''.join(f'<tr><td>{y}<td>{mln(v)}<td>{os(v)}' for y,v in d.items())
 inw=[(D(k),t,mj,te,f) for r,(s,te,l) in INW.items() for t,mj,k,f in l]
 inw.sort(key=lambda r:-r[0])
 il=''.join(f'<li data-m="{e("|".join(mj))}" data-k="{k}"><div class="n">{e(t)}<small>{e(", ".join(mj) or "cała gmina")}'+(' <mark>pieniądze sołectwa</mark>' if f else '')+f'</small></div><span class="kw2">{mln(k)}</span></li>' for k,t,mj,te,f in inw)
-opt=''.join(f'<option>{e(m)}</option>' for m in SOL)
+opt=''.join(f'<label><input type="radio" name="m" value="{e(v)}"{" checked" if not v else ""}><span>{e(t)} <b>{k}</b></span></label>'
+  for v,t,k in [('','Cała gmina',len(inw))]+[(m,m,sum(m in r[2] for r in inw)) for m in SOL])
+
+# --- porównanie z 2026
+def lata(a,b,m,s=None):          # dwa paski: 2026 i 2027; a, b = (codzienne, inwestycje) albo (całość,)
+    r=''
+    for y,v in ((2026,a),(2027,b)):
+        kl=('co','iw') if len(v)==2 else ('in',)
+        r+=f'<span>{y}</span><div class="pas2" aria-hidden="true">'+''.join(f'<i class="{c}" style="width:{x/m*100:.2f}%"></i>' for c,x in zip(kl,v) if x)+f'</div>{kw(sum(v))}'
+    return f'<div class="lata">{r}</div>'
+def zmiana(a,b): return f'<p class="zm">o {kw(abs(b-a))} {"więcej" if b>a else "mniej"}</p>'
+def wiersz(t,u,a,b,m): return f'<li><h3>{e(t)}</h3>{zmiana(sum(a),sum(b))}{lata(a,b,m)}'+(f'<small>{e(u)}</small>' if u else '')+'</li>'
+def grupa(r): return next((g[0] for g in WYD if r[:3] in g[4]),None) or GRUPA_DODATKOWA[r[:3]]
+MAJ27={r:D(v[0]) for r,v in INW.items()}
+por=[]
+for g,s in G:
+    r26=[(D(a),D(b)) for r,(a,b) in ROZ26.items() if grupa(r)==g[0]]
+    b26=sum(b for _,b in r26); m26=sum(a for a,_ in r26)-b26; m27=sum(MAJ27.get(r[0],0) for r in g[5])
+    por.append((g,(b26,m26),(s-m27,m27)))
+assert sum(sum(a) for _,a,_ in por)==WYDATKI26 and sum(b[0] for *_,b in por)==BIEZACE
+pm=max(max(sum(a),sum(b)) for _,a,b in por)
+por_g=''.join(wiersz(g[1],UWAGI26.get(g[0]),a,b,pm) for g,a,b in por)
+por_r=wiersz('Wszystkie wydatki','',(BIEZACE26,MAJATKOWE26),(BIEZACE,MAJATKOWE),WYDATKI26)
+por_t=''.join(f'<tr><td>{e(g[1])}'+''.join(f'<td>{mln(x)}' for x in (a[0],b[0],a[1],b[1])) for g,a,b in por)
+por_t+=''.join(['<tr><td>Razem']+[f'<td>{mln(x)}' for x in (BIEZACE26,BIEZACE,MAJATKOWE26,MAJATKOWE)])
+d27={t:s for t,_,s in DS}
+dr=[(t,u,sum(D(x) for x in l),d27[t]) for t,u,l in DOCH26]
+dr.append(('Pozostałe wpływy','Inne podatki, opłaty rodziców, czynsze, podatek CIT i drobne wpływy.',DOCHODY26-sum(r[2] for r in dr),DOCHODY-sum(r[3] for r in dr)))
+dm26=max(max(r[2:]) for r in dr)
+por_d=''.join(wiersz(t,u,(a,),(b,),dm26) for t,u,a,b in dr)
 
 with open('public/budzet-2027.csv','w',newline='',encoding='utf-8-sig') as f:
-    w=csv.writer(f,delimiter=';'); w.writerow(['rodzaj','grupa','kod rozdziału','nazwa','miejscowość','kwota zł','na mieszkańca zł'])
+    w=csv.writer(f,delimiter=';'); w.writerow(['rodzaj','grupa','kod rozdziału','nazwa','miejscowość','kwota zł','na mieszkańca zł','kwota 2026 zł'])
     p=lambda x:str(D(x).quantize(D('0.01'))).replace('.',',')
     for g in WYD:
-        for r in g[5]: w.writerow(['wydatek',g[1],r[0],r[1],'',p(r[3]),p(D(r[3])/MIESZKANCY)])
+        for r in g[5]: w.writerow(['wydatek',g[1],r[0],r[1],'',p(r[3]),p(D(r[3])/MIESZKANCY),p(ROZ26[r[0]][0]) if r[0] in ROZ26 else '0,00'])
     for t,o,s in DS: w.writerow(['dochód',t,'',t,'',p(s),p(s/MIESZKANCY)])
     for r,(s,te,l) in INW.items():
         for t,mj,k,fl in l: w.writerow(['inwestycja (zawarta w wydatkach)',te,r,t,', '.join(mj),p(k),p(D(k)/MIESZKANCY)])
@@ -66,6 +97,8 @@ R=dict(MONETY=monety,LEGENDA=legenda,WYD=wyd,DOCH=doch,DLUG=dlug,DTAB=dtab,INW=i
  W_MLN=mln(WYDATKI),W_OS=os(WYDATKI),D_MLN=mln(DOCHODY),D_OS=os(DOCHODY),DEF_MLN=mln(DEFICYT),DEF_OS=os(DEFICYT),
  P_D=pc(DOCHODY),P_K=pc(KREDYT),P_O=pc(DEFICYT-KREDYT),KR_MLN=mln(KREDYT),OSZ_MLN=mln(DEFICYT-KREDYT),
  BRAK_B=mln(BIEZACE-DOCH_BIEZACE),MAJ=mln(MAJATKOWE),LUDZIE=lk(MIESZKANCY),
+ POR_R=por_r,POR_G=por_g,POR_T=por_t,POR_D=por_d,V_MNIEJ=str(WYDATKI26-WYDATKI),MNIEJ=os(WYDATKI26-WYDATKI),V_COD=str(BIEZACE-BIEZACE26),COD=os(BIEZACE-BIEZACE26),
+ PW26=mln(BIEZACE26_PW),PLAN26=mln(BIEZACE26),WZR_PW=mln(BIEZACE-BIEZACE26_PW),
  DL27=mln(d[2027]),DL27OS=os(d[2027]),DL26=mln(d[2026]),V_W=str(WYDATKI),V_D=str(DOCHODY),NL=str(MIESZKANCY))
 for k,v in R.items(): T=T.replace('{{'+k+'}}',v)
 assert '{{' not in T, T[T.find('{{'):][:40]
