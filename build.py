@@ -9,13 +9,17 @@ def lk(x,m=0):
 def os(x):                       # na mieszkańca rocznie
     v=D(x)/MIESZKANCY; return lk(v,0 if v>=10 else 2)+N+'zł'
 def mln(x):
-    x=D(x)
-    return lk(x/1000000,1)+N+'mln'+N+'zł' if x>=1000000 else lk(x/1000,0 if x>=10000 else 1)+N+'tys.'+N+'zł' if x>=1000 else lk(x)+N+'zł'
+    x=D(x); z=lambda v,m: lk(v,m).removesuffix(',0')
+    if x>=1000000: return z(x/1000000,1)+N+'mln'+N+'zł'
+    if x>=1000: return z(x/1000,0 if x>=10000 else 1)+N+'tys.'+N+'zł'
+    return lk(x)+N+'zł'
 def kw(x,tag='span',c='kw'): return f'<{tag} class="{c}" data-v="{x}">{os(x)}</{tag}>'
 
-G=[(g,sum(D(r[3]) for r in g[5])) for g in WYD]
+for g in WYD: g[5].sort(key=lambda r:-D(r[3]))
+G=sorted(((g,sum(D(r[3]) for r in g[5])) for g in WYD),key=lambda x:-x[1])
 # --- 100 monet: metoda największych reszt, piąta grupa i dalsze razem jako "pozostałe"
-gl=[(g[1],s,g[3]) for g,s in G if g[3]!='c0']
+# kolejność z WYD, bo sąsiednie kolory są dobrane tak, żeby rozróżniał je daltonista
+gl=[(g[1],s,g[3]) for g,s in sorted(G,key=lambda x:x[0][3]) if g[3]!='c0']
 gl.append(('Pozostałe: kultura, grunty, straż, odsetki, rezerwy',sum(s for g,s in G if g[3]=='c0'),'c0'))
 q=[s*100/WYDATKI for _,s,_ in gl]; n=[int(x) for x in q]
 for i in sorted(range(len(q)),key=lambda i:q[i]-n[i],reverse=True)[:100-sum(n)]: n[i]+=1
@@ -60,7 +64,8 @@ pc=lambda x:f'{D(x)/WYDATKI*100:.3f}%'
 T=open('szablon.html',encoding='utf-8').read()
 R=dict(MONETY=monety,LEGENDA=legenda,WYD=wyd,DOCH=doch,DLUG=dlug,DTAB=dtab,INW=il,OPT=opt,NINW=str(len(inw)),
  W_MLN=mln(WYDATKI),W_OS=os(WYDATKI),D_MLN=mln(DOCHODY),D_OS=os(DOCHODY),DEF_MLN=mln(DEFICYT),DEF_OS=os(DEFICYT),
- P_D=pc(DOCHODY),P_K=pc('9440067.98'),P_O=pc(DEFICYT-D('9440067.98')),MAJ=mln(MAJATKOWE),LUDZIE=lk(MIESZKANCY),
+ P_D=pc(DOCHODY),P_K=pc(KREDYT),P_O=pc(DEFICYT-KREDYT),KR_MLN=mln(KREDYT),OSZ_MLN=mln(DEFICYT-KREDYT),
+ BRAK_B=mln(BIEZACE-DOCH_BIEZACE),MAJ=mln(MAJATKOWE),LUDZIE=lk(MIESZKANCY),
  DL27=mln(d[2027]),DL27OS=os(d[2027]),DL26=mln(d[2026]),V_W=str(WYDATKI),V_D=str(DOCHODY),NL=str(MIESZKANCY))
 for k,v in R.items(): T=T.replace('{{'+k+'}}',v)
 assert '{{' not in T, T[T.find('{{'):][:40]

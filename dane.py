@@ -1,31 +1,33 @@
-"""Dane z projektu uchwały budżetowej Gminy Czernichów na 2027 r. (druk nr 9) i WPF 2027-2045 (druk nr 10).
+"""Dane z uchwały budżetowej Gminy Czernichów na 2027 r. (nr XXXIII.473.2026 z 18.12.2026) i WPF 2027-2045 (nr XXXIII.474.2026).
 Kwoty w groszach-dokładnych złotych. Uruchomienie build.py sprawdza wszystkie sumy z dokumentem."""
 from decimal import Decimal as D
 
 MIESZKANCY = 15507            # GUS BDL, stan na 31.12.2025, zmienna 72305
-DOCHODY, WYDATKI = D('121227462.15'), D('135427790.66')
-BIEZACE, MAJATKOWE = D('113495789.13'), D('21932001.53')
-DEFICYT = D('14200328.51')
+DOCHODY, WYDATKI = D('125168402.09'), D('141979881.76')
+BIEZACE, MAJATKOWE = D('115338575.20'), D('26641306.56')
+DOCH_BIEZACE, DOCH_MAJATKOWE = D('112686562.62'), D('12481839.47')
+DEFICYT = D('16811479.67')
+KREDYT, UNIJNE, WOLNE, POZYCZKI = D('9440067.98'), D('1958275.70'), D('5393135.99'), D('20000') # pokrycie deficytu, § 3 uchwały
 
 # (klucz, nazwa, opis, kolor, {dział: suma z uchwały}, [(rozdział, nazwa po ludzku, opis, kwota)])
 WYD = [
  ('szkoly','Szkoły i przedszkola','Nauczyciele, budynki, dowozy, świetlice i obiady.','c1',
-  {'801':'54111969.30','854':'82550.00'},[
-  ('80101','Szkoły podstawowe','Głównie pensje nauczycieli i utrzymanie budynków.','30933681.30'),
-  ('80104','Przedszkola','Przedszkola gminne oraz dotacje dla prowadzonych przez innych.','11417760.00'),
-  ('80150','Wsparcie uczniów ze szczególnymi potrzebami w szkołach','Zajęcia i pomoc dla uczniów z orzeczeniami.','3597000.00'),
-  ('80149','Wsparcie dzieci ze szczególnymi potrzebami w przedszkolach','','2699812.00'),
-  ('80107','Świetlice szkolne','','2360291.00'),
+  {'801':'55182367.30','854':'82550.00'},[
+  ('80101','Szkoły podstawowe','Głównie pensje nauczycieli i utrzymanie budynków.','31672601.30'),
+  ('80104','Przedszkola','Przedszkola gminne oraz dotacje dla prowadzonych przez innych.','11619239.00'),
+  ('80150','Wsparcie uczniów ze szczególnymi potrzebami w szkołach','Zajęcia i pomoc dla uczniów z orzeczeniami.','3638816.00'),
+  ('80149','Wsparcie dzieci ze szczególnymi potrzebami w przedszkolach','','2704596.00'),
+  ('80107','Świetlice szkolne','','2426074.00'),
   ('80113','Dowożenie uczniów do szkół','','1265500.00'),
-  ('80148','Stołówki','','701027.00'),
-  ('80103','Zerówki w szkołach','','654697.00'),
+  ('80148','Stołówki','','711013.00'),
+  ('80103','Zerówki w szkołach','','662327.00'),
   ('80195','Pozostałe wydatki na oświatę','','288709.00'),
   ('80146','Szkolenia nauczycieli','','193492.00'),
   ('85406','Poradnie psychologiczno-pedagogiczne','','82550.00')]),
  ('rodzina','Rodzina, zdrowie i pomoc społeczna','Zasiłki, żłobek, opieka nad seniorami, pomoc w kryzysie.','c2',
-  {'855':'9092470.00','852':'7094488.46','853':'2043240.82','851':'328000.00'},[
+  {'855':'9092470.00','852':'9329089.89','853':'2043240.82','851':'328000.00'},[
   ('85502','Świadczenia rodzinne i alimenty','Zasiłki wypłacane mieszkańcom oraz ich obsługa.','5339906.00'),
-  ('85219','Ośrodek Pomocy Społecznej','Pracownicy socjalni i prowadzenie ośrodka.','3073403.46'),
+  ('85219','Ośrodek Pomocy Społecznej','Pracownicy socjalni, prowadzenie ośrodka i 2,4 mln zł na przebudowę budynku na Centrum Usług Społecznych.','5308004.89'),
   ('85516','Żłobek i opieka nad dziećmi do 3 lat','2027 to pierwszy rok działania Samorządowego Żłobka w Czernichowie.','2779210.00'),
   ('85202','Pobyt mieszkańców w domach pomocy społecznej','Gmina dopłaca, gdy seniora i jego rodziny na to nie stać.','2201000.00'),
   ('85395','Projekty społeczne','Między innymi rozwój usług społecznych i cyfryzacja szkół z pieniędzy unijnych.','2043240.82'),
@@ -47,51 +49,50 @@ WYD = [
   ('85215','Dodatki mieszkaniowe','','7000.00'),
   ('85515','Koordynacja świadczeń z innymi krajami','','5000.00')]),
  ('drogi','Drogi i autobusy','Komunikacja z Krakowem, remonty, projekty dróg i chodników.','c3',
-  {'600':'15665676.15'},[
-  ('60004','Autobusy','Dopłata do kursów, przekazywana głównie innym samorządom.','6650000.00'),
+  {'600':'16165656.15'},[
+  ('60004','Autobusy','Dopłata do kursów, przekazywana głównie innym samorządom.','7149980.00'),
   ('60016','Drogi gminne','Remonty, odśnieżanie, przebudowy i projekty.','6143688.31'),
   ('60014','Drogi powiatowe','Gmina dokłada się do dróg i chodników powiatu.','2659487.84'),
   ('60013','Droga wojewódzka 780','Projekt rozbudowy w Przegini Duchownej.','152500.00'),
   ('60020','Przystanki','','60000.00')]),
  ('urzad','Urząd i administracja','Urzędnicy, rada gminy, wspólna księgowość, promocja.','c4',
-  {'750':'15518327.73','751':'3200.00','752':'3300.00'},[
-  ('75023','Urząd Gminy','Pensje, rachunki, sprzęt, winda w budynku urzędu.','11193838.00'),
+  {'750':'15752784.80','751':'3200.00','752':'3300.00'},[
+  ('75023','Urząd Gminy','Pensje, rachunki, sprzęt i winda w budynku urzędu za 760 tys. zł.','11748838.00'),
   ('75085','Wspólna obsługa jednostek gminy','Na przykład kadry i księgowość szkół.','1987304.00'),
   ('75095','Pozostałe wydatki administracji','Między innymi składki w stowarzyszeniach gmin.','853456.80'),
   ('75011','Zadania zlecone przez państwo','Na przykład ewidencja ludności i dowody osobiste.','717086.00'),
   ('75022','Rada Gminy','','345100.00'),
-  ('75092','Spadki, które przejęła gmina','Gmina dziedziczy, gdy nie ma innych spadkobierców. Także długi.','320542.93'),
   ('75075','Promocja gminy','','101000.00'),
   ('75101','Rejestr wyborców','','3200.00'),
   ('75224','Kwalifikacja wojskowa','','2000.00'),
   ('75281','Ochrona ludności i obrona cywilna','','800.00'),
   ('75212','Pozostałe wydatki obronne','','500.00')]),
  ('srodowisko','Śmieci, oświetlenie i środowisko','Wywóz odpadów, lampy uliczne, czystość, zwierzęta.','c5',
-  {'900':'15387111.66'},[
+  {'900':'16188354.36'},[
   ('90002','Śmieci','W tym 3,8 mln zł na budowę punktu selektywnej zbiórki odpadów (PSZOK).','10858425.19'),
   ('90015','Oświetlenie ulic','Prąd, naprawy i nowe lampy.','1740503.64'),
-  ('90001','Zatrzymywanie deszczówki','Inwestycja przy szkole w Przegini Duchownej.','1316719.39'),
+  ('90001','Zatrzymywanie deszczówki','Inwestycja przy szkole w Przegini Duchownej.','1547511.09'),
   ('90005','Ochrona powietrza','','507120.00'),
   ('90013','Schronisko i opieka nad zwierzętami','','270000.00'),
   ('90026','Inne działania związane z odpadami','','250000.00'),
   ('90004','Zieleń','','192607.20'),
   ('90003','Sprzątanie miejsc publicznych','','180736.24'),
-  ('90095','Pozostałe','','71000.00')]),
- ('kultura','Kultura, sport i turystyka','Biblioteki, boiska, szatnie, kluby, scena w Dąbrowie.','c0',
-  {'921':'2911256.48','926':'2046043.78','925':'65000.00','630':'31000.00'},[
+  ('90095','Pozostałe wydatki komunalne','W tym 370 tys. zł na wynagrodzenia. Uchwała nie opisuje, czego dokładnie dotyczą.','641451.00')]),
+ ('kultura','Kultura, sport i turystyka','Biblioteki, boiska, szatnie, kluby, nowe centrum w Nowej Wsi Szlacheckiej.','c0',
+  {'921':'2261256.48','926':'2920977.78','925':'65000.00','630':'31000.00'},[
   ('92116','Biblioteki','W tym nowa filia w Rusocicach.','1872784.18'),
   ('92605','Sport','Szatnie, dotacje dla klubów, stypendia.','1571300.00'),
-  ('92195','Pozostała kultura','W tym 700 tys. zł na scenę plenerową w Dąbrowie Szlacheckiej.','790620.00'),
+  ('92195','Pozostała kultura','W tym 50 tys. zł na scenę plenerową w Dąbrowie Szlacheckiej.','140620.00'),
   ('92601','Boiska i obiekty sportowe','','248743.78'),
   ('92105','Wydarzenia i zadania kulturalne','','226500.00'),
-  ('92695','Orlik w Wołowicach i place zabaw','','226000.00'),
+  ('92695','Nowe miejsca do sportu i rekreacji','Centrum Lokalnej Aktywności w Nowej Wsi Szlacheckiej, Orlik w Wołowicach i place zabaw.','1100934.00'),
   ('92503','Pomniki przyrody','','65000.00'),
   ('63003','Turystyka','','31000.00'),
   ('92109','Świetlica w Zagaciu','','21352.30')]),
  ('mienie','Grunty, budynki, woda i kanalizacja','Wykup działek pod drogi, budynki gminne, rolnictwo.','c0',
-  {'700':'2875412.16','010':'1331234.00','710':'150000.00','020':'38000.00'},[
+  {'700':'2875412.16','010':'2708548.00','710':'150000.00','020':'38000.00'},[
   ('70005','Grunty i budynki gminne','W tym wykup gruntów pod drogi.','2556112.16'),
-  ('01044','Kanalizacja','W tym projekt dla Dąbrowy Szlacheckiej.','526200.00'),
+  ('01044','Kanalizacja','Rozbudowa sieci oraz projekty dla Dąbrowy Szlacheckiej, Nowej Wsi Szlacheckiej i Zagacia.','1903514.00'),
   ('01008','Rowy i ochrona przed powodzią','W tym projekt zbiornika w Czułówku.','343700.00'),
   ('01095','Drogi do pól i sprawy rolnictwa','','339000.00'),
   ('70007','Mieszkania gminne','','307300.00'),
@@ -104,8 +105,8 @@ WYD = [
  ('dlug','Odsetki od długu','Koszt kredytów. Spłata samych rat jest liczona osobno.','c0',
   {'757':'2800000.00'},[('75702','Odsetki od kredytów i pożyczek','','2800000.00')]),
  ('straz','Straż pożarna i bezpieczeństwo','Głównie ochotnicze straże pożarne.','c0',
-  {'754':'2310580.06'},[
-  ('75412','Ochotnicze straże pożarne','W tym 600 tys. zł na wóz dla OSP w Rybnej.','2089580.06'),
+  {'754':'2419743.96'},[
+  ('75412','Ochotnicze straże pożarne','W tym 600 tys. zł na wóz dla OSP w Rybnej.','2198743.96'),
   ('75421','Zarządzanie kryzysowe','','150000.00'),
   ('75411','Wsparcie Państwowej Straży Pożarnej','','40000.00'),
   ('75414','Obrona cywilna','','25000.00'),
@@ -121,8 +122,8 @@ DOCH = [
  ('Subwencja z budżetu państwa','Pieniądze, które gmina może wydać na dowolne swoje zadania, przede wszystkim na szkoły.',['8178969.00']),
  ('Dotacje na bieżące zadania','Od państwa, Unii i innych instytucji na konkretne cele, na przykład zasiłki.',
   ['2500','195858','3200','500','71421','17070','943556','4907323','264185','496704.38','105215.62','173476.92','268000']),
- ('Dotacje na inwestycje','Najwięcej, 4,5 mln zł, z funduszy unijnych.',['425000','1188331','180000','200000','4076556.69','471011.84']),
- ('Opłaty za śmieci','Składają się na nie wszyscy mieszkańcy. Nie pokrywają całego kosztu wywozu.',['5300000']),
+ ('Dotacje na inwestycje','Najwięcej, 7,3 mln zł, z funduszy unijnych.',['730000','425000','1188331','180000','200000','1349561','4238001.63','471011.84','499934']),
+ ('Opłaty za śmieci','Składają się na nie wszyscy mieszkańcy. Nie pokrywają całego kosztu wywozu.',['6500000']),
  ('Sprzedaż gminnych działek','Jednorazowy zastrzyk: sprzedaną działkę można sprzedać tylko raz.',['3200000']),
  ('Inne podatki lokalne','Od zakupu domu lub auta, rolny, od ciężarówek, od spadków, leśny.',['1010000','928600','475000','200000','95000','84900']),
  ('Opłaty rodziców','Za obiady, przedszkola i żłobek.',['154489.70','646303','982080','277200']),
@@ -144,7 +145,8 @@ SPRZET='Sprzęt i wyposażenie'
 INW = {
  '01008':('209900','Woda',[(SPRZET+' (melioracje)',[],'9900',''),('Projekt zbiornika przeciwpowodziowego',[Cu],'200000','')]),
  '01043':('100000','Woda',[('Wykup sieci wodociągowej',[],'100000','')]),
- '01044':('525000','Kanalizacja',[('Dopłaty do przydomowych oczyszczalni',[],'45000',''),('Projekt kanalizacji sanitarnej',[Da],'430000',''),('Wykup sieci kanalizacyjnej',[],'50000','')]),
+ '01044':('1902314','Kanalizacja',[('Dopłaty do przydomowych oczyszczalni',[],'45000',''),('Projekt kanalizacji sanitarnej',[Da],'440000',''),('Projekt kanalizacji sanitarnej',[No],'269924',''),('Projekt kanalizacji sanitarnej',[Za],'297390',''),
+   ('Projekt kanalizacji sanitarnej w przysiółku Wyźrał',[Za,No,Da],'70000',''),('Rozbudowa kanalizacji sanitarnej (projekt unijny „Ochrona naturalna zlewni Wisły”)',[],'730000',''),('Wykup sieci kanalizacyjnej',[],'50000','')]),
  '01095':('300000','Drogi',[('Modernizacja dróg dojazdowych do pól',[],'300000','')]),
  '60013':('150000','Drogi',[('Projekt rozbudowy drogi wojewódzkiej 780 (850 m)',[PD],'150000','')]),
  '60014':('2659487.84','Drogi',[('Modernizacja dróg powiatowych Liszki–Czernichów i Rączna–Wołowice',[Cz,Wo],'1509487.84',''),
@@ -166,10 +168,10 @@ INW = {
  '70007':('250000','Grunty i budynki',[('Modernizacja budynku przy ul. Okrąglica 7',[PD],'100000',''),('Modernizacja budynku przy ul. Śląskiej 2',[PD],'150000','')]),
  '71035':('1000','Grunty i budynki',[(SPRZET+' (cmentarze)',[],'1000','')]),
  '75022':('2000','Urząd',[(SPRZET+' (rada gminy)',[],'2000','')]),
- '75023':('417000','Urząd',[(SPRZET+' (urząd)',[],'115000',''),('Sprzęt biurowy',[],'10000',''),('Meble w urzędzie',[],'12000',''),('Winda w budynku Urzędu Gminy',[],'220000',''),('Wentylacja w budynku Urzędu Gminy',[],'60000','')]),
+ '75023':('955500','Urząd',[(SPRZET+' (urząd)',[],'113500',''),('Sprzęt biurowy',[],'10000',''),('Meble w urzędzie',[],'12000',''),('Winda w budynku Urzędu Gminy',[],'760000',''),('Wentylacja w budynku Urzędu Gminy',[],'60000','')]),
  '75085':('15000','Urząd',[(SPRZET+' (wspólna obsługa)',[],'10000',''),('Licencje i oprogramowanie (wspólna obsługa)',[],'5000','')]),
  '75095':('10000','Urząd',[(SPRZET+' (administracja)',[],'10000','')]),
- '75412':('630000','Straż i bezpieczeństwo',[('Remont budynku OSP',[Ry],'30000',S),('Średni samochód ratowniczo-gaśniczy dla OSP',[Ry],'600000','')]),
+ '75412':('739163.90','Straż i bezpieczeństwo',[('Dopłata do budowy garażu',[Da],'109163.90',''),('Remont budynku OSP',[Ry],'30000',S),('Średni samochód ratowniczo-gaśniczy dla OSP',[Ry],'600000','')]),
  '75414':('10000','Straż i bezpieczeństwo',[(SPRZET+' (obrona cywilna)',[],'10000','')]),
  '75818':('314728.30','Rezerwa',[('Rezerwa na inwestycje',[],'314728.30','')]),
  '80101':('942302.30','Szkoły i przedszkola',[(SPRZET+' (szkoły)',[],'96950',''),('Licencje i oprogramowanie (szkoły)',[],'9000',''),('Modernizacja sieci informatycznej w szkole',[Ka],'20000',S),
@@ -181,9 +183,9 @@ INW = {
  '80149':('8000','Szkoły i przedszkola',[(SPRZET+' (specjalne potrzeby, przedszkola)',[],'8000','')]),
  '80150':('43000','Szkoły i przedszkola',[(SPRZET+' (specjalne potrzeby, szkoły)',[],'43000','')]),
  '85154':('66400','Zdrowie i pomoc',[(SPRZET+' (profilaktyka uzależnień)',[],'10000',''),('Urządzenia na place zabaw',[],'56400','')]),
- '85219':('225683.46','Zdrowie i pomoc',[(SPRZET+' (pomoc społeczna)',[],'19000',''),('Licencje i oprogramowanie (pomoc społeczna)',[],'4800',''),('Przebudowa budynku na Centrum Usług Społecznych',[Cz],'201883.46','')]),
+ '85219':('2460284.89','Zdrowie i pomoc',[(SPRZET+' (pomoc społeczna)',[],'19000',''),('Licencje i oprogramowanie (pomoc społeczna)',[],'4800',''),('Przebudowa budynku na Centrum Usług Społecznych',[Cz],'2436484.89','')]),
  '85395':('40000','Szkoły i przedszkola',[('Sprzęt do cyfryzacji szkół (projekt unijny)',[],'40000','')]),
- '90001':('1316719.39','Woda',[('Zatrzymywanie deszczówki przy szkole',[PD],'1316719.39','')]),
+ '90001':('1541511.09','Woda',[('Zatrzymywanie deszczówki przy szkole',[PD],'1541511.09','')]),
  '90002':('3838207.19','Śmieci',[(SPRZET+' (odpady)',[],'10000',''),('Budowa punktu selektywnej zbiórki odpadów (PSZOK)',[],'3828207.19','')]),
  '90003':('30000','Śmieci',[(SPRZET+' (sprzątanie)',[],'30000','')]),
  '90015':('594503.64','Oświetlenie',[('Budowa oświetlenia w całej gminie',[],'170000',''),('Projekt oświetlenia',[Ka],'16352.30',S),('Budowa oświetlenia',[No],'63764.56',S),('Budowa oświetlenia',[PN],'27650.72',S),
@@ -194,9 +196,9 @@ INW = {
  '92105':('15000','Kultura i sport',[(SPRZET+' (kultura)',[],'15000','')]),
  '92109':('21352.30','Kultura i sport',[('Wyposażenie kuchni w świetlicy',[Za],'21352.30',S)]),
  '92116':('748155.18','Kultura i sport',[('Filia biblioteki i miejsce spotkań',[Ru],'748155.18','')]),
- '92195':('700000','Kultura i sport',[('Scena plenerowa z widownią',[Da],'700000','')]),
+ '92195':('50000','Kultura i sport',[('Scena plenerowa z widownią',[Da],'50000','')]),
  '92601':('60000','Kultura i sport',[('Projekt boiska treningowego LKS Sokół',[Ry],'50000',''),('Projekt oświetlenia boiska',[Cu],'10000','')]),
  '92605':('1141000','Kultura i sport',[('Budowa szatni sportowej',[Cz],'836000',''),('Modernizacja szatni LKS Start',[Ka],'100000',''),('Projekt szatni sportowej z zapleczem',[Ru],'95000',''),
    ('Budowa szatni sportowej z zapleczem',[Ru],'10000',S),('Wyposażenie szatni sportowej',[Cz],'100000','')]),
- '92695':('185000','Kultura i sport',[('Modernizacja Orlika',[Wo],'185000','')]),
+ '92695':('1059934','Kultura i sport',[('Centrum Lokalnej Aktywności: teren do sportu i rekreacji',[No],'874934',''),('Modernizacja Orlika',[Wo],'185000','')]),
 }
