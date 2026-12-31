@@ -23,7 +23,8 @@
     <div class="ht">
       <h1>Na co pójdą pieniądze gminy w&nbsp;2027&nbsp;roku?</h1>
       <p class="lead">Gmina Czernichów planuje wydać <b>{{W_MLN}}</b>. To <b>{{W_OS}}</b> na każdego z&nbsp;{{LUDZIE}} mieszkańców.</p>
-      <p class="stan"><b>Budżet jest uchwalony.</b> Rada gminy przyjęła go 18&nbsp;grudnia 2026 jednogłośnie: 13&nbsp;osób było za, 2&nbsp;były nieobecne. W&nbsp;ciągu roku kwoty mogą się jeszcze zmieniać.</p>
+      <p class="stan"><b>Budżet jest uchwalony.</b> Rada gminy przyjęła go 18&nbsp;grudnia 2026 jednogłośnie: 13&nbsp;osób było za, 2&nbsp;były nieobecne. W&nbsp;ciągu roku kwoty będą się jeszcze zmieniać.</p>
+      <p class="stan br"><b>Do planu brakuje {{DEF_MLN}}.</b> Gmina chce na to wziąć {{KR_MLN}} kredytu, a&nbsp;resztę dołożyć z&nbsp;oszczędności. <a href="#deficyt">Zobacz deficyt i&nbsp;dług</a></p>
     </div>
     <figure>
       <figcaption>Gdyby cały budżet wynosił 100&nbsp;zł</figcaption>
@@ -47,10 +48,41 @@
   <div class="lista">{{WYD}}</div>
 </div></section>
 
-<section id="dochody" class="tlo"><div class="wrap">
+<section id="deficyt" class="tlo"><div class="wrap">
+  <h2>Do planu brakuje {{DEF_MLN}}</h2>
+  <p class="int">Gmina chce wydać więcej, niż dostanie. Różnicę, czyli deficyt, pokryje kredytem i&nbsp;pieniędzmi, które zostały z&nbsp;poprzednich lat.</p>
+  <div class="por">
+    <div><p>Wydatki <b>{{W_MLN}}</b></p><div class="pas"><i class="wy" style="width:100%"></i></div></div>
+    <div><p>Skąd na to pieniądze</p><div class="pas"><i class="in" style="width:{{P_D}}"></i><i class="kr" style="width:{{P_K}}"></i><i class="os" style="width:{{P_O}}"></i></div>
+      <ul class="kl"><li><i class="in"></i>Dochody <b>{{D_MLN}}</b></li><li><i class="kr"></i>Nowy kredyt <b>{{KR_MLN}}</b></li><li><i class="os"></i>Pieniądze z&nbsp;poprzednich lat <b>{{OSZ_MLN}}</b></li></ul></div>
+  </div>
+
+  <h3 class="h3">Czy stałe dochody wystarczają na codzienne wydatki?</h3>
+  <p class="int">Codzienne (bieżące) wydatki to pensje, prąd, autobusy czy zasiłki. W&nbsp;latach 2021–2025 po ich opłaceniu gminie zostawało od {{NAD_MIN}} do {{NAD_MAX}} rocznie. W&nbsp;planie na 2027&nbsp;rok brakuje {{BRAK_B}}.</p>
+  <ul class="saldo">{{SALDO}}</ul>
+  <p class="akapit">To tak, jakby domowe rachunki były wyższe niż pensja. Prawo na to pozwala, jeśli gmina ma oszczędności, i&nbsp;według prognozy gminy właśnie z&nbsp;nich, a&nbsp;nie z&nbsp;kredytu, ma pokryć tę część. Te same oszczędności nie pójdą już jednak na inwestycje. W&nbsp;uzasadnieniu projektu gmina tłumaczyła wzrost wydatków otwarciem żłobka, nową siedzibą pomocy społecznej, halą w&nbsp;Przegini Duchownej i&nbsp;wzrostem cen.</p>
+
+  <h3 class="h3">Dług gminy</h3>
+  <p class="int">Przez lata stał w&nbsp;miejscu, około 40&nbsp;mln&nbsp;zł. Na koniec 2025&nbsp;roku było to {{DL25}}, a&nbsp;na koniec 2027 ma być {{DL27}}, czyli {{DL27OS}} na mieszkańca. Gmina planuje spłacić całość do 2045&nbsp;roku, jeśli nie weźmie kolejnych kredytów.</p>
+  <ul class="kl"><li><i class="wy"></i>Tak było</li><li><i class="pr"></i>Prognoza</li></ul>
+  <ul class="dlug" aria-label="Dług gminy na koniec roku, 2020–2045">{{DLUG}}</ul>
+  <p class="akapit">Prognoza na koniec 2026&nbsp;roku to {{DL26}}. Na koniec września dług wynosił {{DLIX}}, bo zaplanowanego na ten rok kredytu gmina jeszcze wtedy nie wzięła.</p>
+  <details class="tab"><summary>Pokaż dług w&nbsp;tabeli</summary><table><thead><tr><th>Koniec roku<th>Dług</thead><tbody>{{DTAB}}</tbody></table></details>
+</div></section>
+
+<section id="dochody"><div class="wrap">
   <h2>Skąd gmina ma pieniądze</h2>
   <p class="int">Razem <span class="kw" data-v="{{V_D}}">{{D_OS}}</span> <span class="jed">na mieszkańca rocznie</span>. Ponad połowa to udział w&nbsp;podatku dochodowym mieszkańców.</p>
   <ul class="lista dl">{{DOCH}}</ul>
+</div></section>
+
+<section id="plan" class="tlo"><div class="wrap">
+  <h2>Plan to jedno, a&nbsp;co wychodzi naprawdę?</h2>
+  <p class="int">Budżet zmienia się przez cały rok. W&nbsp;samym 2025&nbsp;roku poprawiano go 152&nbsp;razy. W&nbsp;każdym z&nbsp;ostatnich pięciu lat gmina wydała mniej, niż planowała, i&nbsp;skończyła rok lepiej, niż zapowiadał uchwalony budżet.</p>
+  <ul class="kl"><li><i class="p1"></i>Wydatki uchwalone w&nbsp;grudniu</li><li><i class="p2"></i>Plan po zmianach</li><li><i class="wy"></i>Wydane naprawdę</li></ul>
+  <ul class="por26 plany">{{PLANY}}</ul>
+  <p class="akapit">Niższe wydatki to nie zawsze oszczędność. Często inwestycja się opóźnia i&nbsp;jej koszt przechodzi na następny rok. Dlatego deficyt na 2027&nbsp;rok też może skończyć się inaczej, ale nie musi.</p>
+  <details class="tab"><summary>Pokaż dochody i&nbsp;wydatki w&nbsp;tabeli</summary><div class="prz"><table><thead><tr><th>Rok<th>Dochody: plan<th>po zmianach<th>wykonanie<th>Wydatki: plan<th>po zmianach<th>wykonanie</thead><tbody>{{PLANY_T}}</tbody></table></div></details>
 </div></section>
 
 <section id="porownanie"><div class="wrap">
@@ -62,23 +94,20 @@
   <details class="tab"><summary>Pokaż wydatki w&nbsp;tabeli</summary><div class="prz"><table><thead><tr><th>Grupa<th>Codzienne 2026<th>Codzienne 2027<th>Inwestycje 2026<th>Inwestycje 2027</thead><tbody>{{POR_T}}</tbody></table></div></details>
   <h3 class="h3">A&nbsp;dochody?</h3>
   <ul class="por26">{{POR_D}}</ul>
-  <p class="akapit">Porównujemy oba budżety z&nbsp;dnia uchwalenia. Plan na 2026&nbsp;rok zmieniał się później wiele razy: na codzienne wydatki miało wystarczyć {{PLAN26}}, a&nbsp;gmina spodziewa się wydać {{PW26}}. Od tej kwoty wzrost w&nbsp;2027&nbsp;roku wynosi {{WZR_PW}}. Kwoty nie uwzględniają wzrostu cen, a&nbsp;oba lata dzielimy przez tę samą liczbę mieszkańców.</p>
+  <p class="akapit">Porównujemy oba budżety z&nbsp;dnia uchwalenia, bo rok 2026 nie jest jeszcze rozliczony. Sprawozdanie gmina publikuje wiosną. Plan na 2026&nbsp;rok zmieniał się wiele razy: na koniec września zakładał już {{PL26IX}} wydatków zamiast {{PL26}}, a&nbsp;do tego dnia gmina wydała {{WY26IX}}. Na codzienne wydatki miało wystarczyć {{PLAN26}}, a&nbsp;gmina spodziewa się wydać {{PW26}}. Od tej kwoty wzrost w&nbsp;2027&nbsp;roku wynosi {{WZR_PW}}. Kwoty nie uwzględniają wzrostu cen, a&nbsp;oba lata dzielimy przez tę samą liczbę mieszkańców.</p>
 </div></section>
 
-<section id="deficyt" class="tlo"><div class="wrap">
-  <h2>Do planu brakuje {{DEF_MLN}}</h2>
-  <p class="int">Gmina chce wydać więcej, niż dostanie. Różnicę, czyli deficyt, pokryje kredytem i&nbsp;pieniędzmi, które zostały z&nbsp;poprzednich lat.</p>
-  <div class="por">
-    <div><p>Wydatki <b>{{W_MLN}}</b></p><div class="pas"><i class="wy" style="width:100%"></i></div></div>
-    <div><p>Skąd na to pieniądze</p><div class="pas"><i class="in" style="width:{{P_D}}"></i><i class="kr" style="width:{{P_K}}"></i><i class="os" style="width:{{P_O}}"></i></div>
-      <ul class="kl"><li><i class="in"></i>Dochody <b>{{D_MLN}}</b></li><li><i class="kr"></i>Nowy kredyt <b>{{KR_MLN}}</b></li><li><i class="os"></i>Pieniądze z&nbsp;poprzednich lat <b>{{OSZ_MLN}}</b></li></ul></div>
-  </div>
-  <p class="akapit">Większość deficytu bierze się z&nbsp;inwestycji ({{MAJ}}). Ale i&nbsp;codzienne wydatki, takie jak pensje, prąd i&nbsp;autobusy, mają być o&nbsp;{{BRAK_B}} wyższe niż stałe dochody. Plan na 2026&nbsp;rok też miał taką dziurę. W&nbsp;latach 2021–2025 było odwrotnie: stałe dochody wystarczały na codzienne wydatki i&nbsp;jeszcze zostawało. W&nbsp;uzasadnieniu projektu gmina tłumaczyła zmianę otwarciem żłobka, nową siedzibą pomocy społecznej, halą w&nbsp;Przegini Duchownej i&nbsp;wzrostem cen.</p>
+<section id="oswiata" class="tlo"><div class="wrap">
+  <h2>Szkoły i&nbsp;przedszkola: coraz więcej pieniędzy, uczniów prawie tyle samo</h2>
+  <p class="int">Od 2021 do 2025&nbsp;roku codzienne wydatki na oświatę wzrosły o&nbsp;{{OSW_PR}}, z&nbsp;{{OSW21}} do {{OSW25}}. Uczniów i&nbsp;przedszkolaków w&nbsp;gminnych placówkach przybyło w&nbsp;tym czasie {{UCZ_PR}}.</p>
+  <ul class="kl"><li><i class="co"></i>Codzienne wydatki</li><li><i class="iw"></i>Inwestycje i&nbsp;zakupy</li></ul>
+  <div class="osw"><div class="ow oh" aria-hidden="true"><span>Rok</span><span></span><span>Wydatki</span><span>Uczniowie</span></div>{{OSW}}</div>
+  <p class="akapit">Lata 2015–2025 to pieniądze naprawdę wydane, 2026 i&nbsp;2027 to plany z&nbsp;dnia uchwalenia, a&nbsp;te zwykle są wyższe niż wykonanie. Kwoty nie uwzględniają wzrostu cen. „Uczniowie” to dzieci w&nbsp;szkołach i&nbsp;przedszkolach prowadzonych przez gminę na koniec roku, a&nbsp;wydatki obejmują też dotacje dla przedszkoli prowadzonych przez innych.</p>
 
-  <h3 class="h3">Dług gminy</h3>
-  <p class="int">Na koniec 2027 roku ma wynieść {{DL27}}, czyli {{DL27OS}} na mieszkańca. Rok wcześniej: {{DL26}}. Gmina planuje spłacić całość do 2045&nbsp;roku, jeśli nie weźmie kolejnych kredytów.</p>
-  <ul class="dlug" aria-label="Dług gminy na koniec roku, 2026–2045">{{DLUG}}</ul>
-  <details class="tab"><summary>Pokaż dług w&nbsp;tabeli</summary><table><thead><tr><th>Koniec roku<th>Dług<th>Na mieszkańca</thead><tbody>{{DTAB}}</tbody></table></details>
+  <h3 class="h3">Mieszkańców przybywa, małych dzieci ubywa</h3>
+  <p class="int">W&nbsp;gminie mieszka {{LUDZIE}} osób, o&nbsp;{{L_PR}} więcej niż w&nbsp;2015&nbsp;roku. Dzieci do 4&nbsp;lat jest jednak coraz mniej: {{M25}} wobec {{M21}} w&nbsp;2021&nbsp;roku. Za kilka lat do szkół trafią mniejsze roczniki. Osób w&nbsp;wieku 65&nbsp;lat i&nbsp;więcej od 2015&nbsp;roku przybyło {{L65_PR}}.</p>
+  <div class="prz"><table class="lud"><thead><tr><th>Koniec roku<th>Mieszkańcy<th>0–4 lata<th>5–14 lat<th>65 lat i&nbsp;więcej</thead><tbody>{{LUDN}}</tbody></table></div>
+  <p class="akapit">Dane GUS. Skok między 2019 a&nbsp;2020&nbsp;rokiem to prawdopodobnie efekt przeliczenia danych po spisie powszechnym z&nbsp;2021&nbsp;roku.</p>
 </div></section>
 
 <section id="inwestycje"><div class="wrap">
@@ -107,10 +136,12 @@
   <ul>
     <li><a href="https://bip.malopolska.pl/api/files/4334480">Uchwała budżetowa na 2027 rok</a> (PDF, nr XXXIII.473.2026)</li>
     <li><a href="https://bip.malopolska.pl/ugczernichow,m,471536,uchwala-budzetowa.html">Uchwała budżetowa na 2026 rok</a> (nr XXI.285.2025, do porównania)</li>
+    <li>Sprawozdania z&nbsp;wykonania budżetu za <a href="https://bip.malopolska.pl/api/files/4087616">2025</a>, <a href="https://bip.malopolska.pl/api/files/3787613">2024</a>, <a href="https://bip.malopolska.pl/api/files/3455258">2023</a>, <a href="https://bip.malopolska.pl/api/files/3686616">2022</a> i&nbsp;<a href="https://bip.malopolska.pl/api/files/2900193">2021</a> rok</li>
+    <li>Stan na 30&nbsp;września 2026: <a href="https://bip.malopolska.pl/api/files/4278007">dochody i&nbsp;wydatki</a> oraz <a href="https://bip.malopolska.pl/api/files/4278009">dług</a> (PDF)</li>
     <li><a href="https://bip.malopolska.pl/api/files/4334465">Wieloletnia prognoza finansowa 2027–2045</a> (PDF, nr XXXIII.474.2026)</li>
     <li><a href="https://bip.malopolska.pl/api/files/4334475">Wyniki głosowań z&nbsp;sesji 18&nbsp;grudnia 2026</a> (DOCX)</li>
     <li><a href="https://bip.malopolska.pl/api/files/4324928">Projekt budżetu z&nbsp;listopada 2026</a> (PDF, do porównania)</li>
-    <li><a href="https://bdl.stat.gov.pl/">Bank Danych Lokalnych GUS</a> (liczba mieszkańców)</li>
+    <li><a href="https://bdl.stat.gov.pl/">Bank Danych Lokalnych GUS</a> (liczba i&nbsp;wiek mieszkańców, wydatki na oświatę)</li>
     <li><a href="budzet-2027.csv" download>Pobierz dane z&nbsp;tej strony</a> (CSV, otworzysz w&nbsp;Excelu)</li>
     <li><a href="https://github.com/wkumik/budzetczernichowa/issues">Zgłoś błąd</a></li>
   </ul>

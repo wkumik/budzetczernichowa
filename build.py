@@ -3,8 +3,9 @@ import csv, html, sys
 from decimal import ROUND_HALF_UP
 from dane import *
 from dane2026 import *
+from historia import *
 from sprawdz import sprawdz
-if (z:=sprawdz()): sys.exit('\n'.join(z))
+if (z:=sprawdz()+sprawdz_historie()): sys.exit('\n'.join(z))
 N='\u00a0'; e=html.escape
 def lk(x,m=0):
     s=f'{D(x).quantize(D(1).scaleb(-m),ROUND_HALF_UP):,.{m}f}'.replace(',',N).replace('.',','); return s
@@ -40,12 +41,44 @@ DS=sorted(((t,o,sum(D(x) for x in l)) for t,o,l in DOCH),key=lambda r:(r[0]=='Po
 md=DS[0][2]
 doch=''.join(f'<li><div class="n"><h3>{e(t)}</h3>'+(f'<small>{e(o)}</small>' if o else '')+f'</div>{kw(s)}<div class="b"><i class="in" style="width:{s/md*100:.2f}%"></i></div></li>' for t,o,s in DS)
 
-# --- dług
-d={2026:D(DLUG[2026]),2027:D(DLUG[2027])}
+# --- dług: do 2025 stan faktyczny, od 2026 prognoza
+d={y:D(v) for y,v in DLUG_HIST.items()}
+d|={2026:D(DLUG[2026]),2027:D(DLUG[2027])}
 for y,s in SPLATY.items(): d[y]=d[y-1]-D(s)
 dm=max(d.values())
-dlug=''.join(f'<li tabindex="0" class="{"on" if y==2027 else ""}" aria-label="Koniec {y}: {mln(v)}"><span class="tip"><b>{mln(v)}</b><br>na koniec {y}</span><i style="height:{v/dm*100:.1f}%"></i>'+(f'<em>{y}</em>' if y in(2027,2031,2036,2041,2045) else '')+'</li>' for y,v in d.items())
-dtab=''.join(f'<tr><td>{y}<td>{mln(v)}<td>{os(v)}' for y,v in d.items())
+dlug=''.join(f'<li tabindex="0" class="{"by" if y<2026 else ""}" aria-label="Koniec {y}: {mln(v)}"><span class="tip"><b>{mln(v)}</b><br>{"na koniec" if y<2026 else "prognoza na koniec"} {y}</span><i style="height:{v/dm*100:.1f}%"></i>'+(f'<em>{y}</em>' if y in(2020,2027,2033,2039,2045) else '')+'</li>' for y,v in d.items())
+dtab=''.join(f'<tr><td>{y}{"" if y<2026 else " (prognoza)"}<td>{mln(v)}' for y,v in d.items())
+
+# --- codzienne dochody minus codzienne wydatki
+sal=[(y,D(x[0])-D(x[1]),'') for y,x in CODZIENNE.items()]
+nad=[v for _,v,_ in sal]; assert min(nad)>0
+sal+=[(2026,DOCH_BIEZACE26_PW-BIEZACE26_PW,'prognoza'),(2027,DOCH_BIEZACE-BIEZACE,'plan')]
+sm=max(abs(v) for _,v,_ in sal)
+saldo=''.join(f'<li><span>{y}{f" <small>{o}</small>" if o else ""}</span><div class="os0" aria-hidden="true"><i class="{"pl" if v>0 else "mi"}" style="width:{abs(v)/sm*75:.2f}%"></i></div><b>{"zostało" if v>0 else "brakuje"} {mln(abs(v))}</b></li>' for y,v,o in sal)
+
+# --- plan a wykonanie
+def wyn(v): return f'{mln(abs(v))} {"nadwyżki" if v>0 else "deficytu"}'
+pmx=max(D(w) for t in PLANY.values() for _,w in t)
+plany=''
+for y,t in sorted(PLANY.items(),reverse=True):
+    r=[D(a)-D(w) for a,w in t]
+    assert r[2]>r[0] and D(t[2][1])<min(D(t[0][1]),D(t[1][1])),y
+    pa=''.join(f'<span>{n}</span><div class="pas2" aria-hidden="true"><i class="{c}" style="width:{D(w)/pmx*100:.2f}%"></i></div><b>{mln(w)}</b>' for n,c,(_,w) in zip(('plan','po zmianach','wydane'),('p1','p2','wy'),t))
+    plany+=f'<li><h3>{y}</h3><p class="wynik">Planowano {wyn(r[0])}, wyszło <b>{wyn(r[2])}</b></p><div class="lata">{pa}</div></li>'
+plany_t=''.join(f'<tr><td>{y}'+''.join(f'<td>{mln(t[k][j])}' for j in(0,1) for k in range(3)) for y,t in PLANY.items())
+
+# --- oświata (dział 801)
+o801=[(y,D(a),D(m),'') for y,(a,m,_) in OSWIATA.items()]
+a26=sum(D(x) for r,(_,x) in ROZ26.items() if r[:3]=='801'); m26=D(DZIALY26['801'])-a26
+m27=sum(D(v[0]) for r,v in INW.items() if r[:3]=='801'); w27=next(D(g[4]['801']) for g in WYD if '801' in g[4])
+o801+=[(2026,a26,m26,'plan'),(2027,w27-m27,m27,'plan')]
+omx=max(a+m for _,a,m,_ in o801)
+osw=''.join(f'<div class="ow"><span>{y}{f" <small>{p}</small>" if p else ""}</span><div class="pas2" aria-hidden="true"><i class="co" style="width:{a/omx*100:.2f}%"></i><i class="iw" style="width:{m/omx*100:.2f}%"></i></div><b>{mln(a+m)}</b><span>{lk(UCZNIOWIE[y]) if y in UCZNIOWIE else "–"}</span></div>' for y,a,m,p in o801)
+grw=lambda *g:[sum(x) for x in zip(*(WIEK[k] for k in g))]
+L04,L514,L65=grw('0-4'),grw('5-9','10-14'),grw('65-69','70+'); i21=list(LATA_L).index(2021)
+assert LUDNOSC[-1]==MIESZKANCY and L04[-1]<L04[i21]
+ludn=''.join(f'<tr><td>{y}'+''.join(f'<td>{lk(x[i])}' for x in (LUDNOSC,L04,L514,L65)) for i,y in enumerate(LATA_L))
+pr=lambda a,b:lk((D(b)/D(a)-1)*100)+'%'
 
 # --- inwestycje
 inw=[(D(k),t,mj,te,f) for r,(s,te,l) in INW.items() for t,mj,k,f in l]
@@ -99,6 +132,9 @@ R=dict(MONETY=monety,LEGENDA=legenda,WYD=wyd,DOCH=doch,DLUG=dlug,DTAB=dtab,INW=i
  BRAK_B=mln(BIEZACE-DOCH_BIEZACE),MAJ=mln(MAJATKOWE),LUDZIE=lk(MIESZKANCY),
  POR_R=por_r,POR_G=por_g,POR_T=por_t,POR_D=por_d,V_MNIEJ=str(WYDATKI26-WYDATKI),MNIEJ=os(WYDATKI26-WYDATKI),V_COD=str(BIEZACE-BIEZACE26),COD=os(BIEZACE-BIEZACE26),
  PW26=mln(BIEZACE26_PW),PLAN26=mln(BIEZACE26),WZR_PW=mln(BIEZACE-BIEZACE26_PW),
+ SALDO=saldo,LUDN=ludn,L15=lk(LUDNOSC[0]),L_PR=pr(LUDNOSC[0],LUDNOSC[-1]),L65_PR=pr(L65[0],L65[-1]),M21=lk(L04[i21]),M25=lk(L04[-1]),NAD_MIN=mln(min(nad)),NAD_MAX=mln(max(nad)),PLANY=plany,PLANY_T=plany_t,OSW=osw,
+ OSW_PR=pr(OSWIATA[2021][0],OSWIATA[2025][0]),OSW21=mln(OSWIATA[2021][0]),OSW25=mln(OSWIATA[2025][0]),UCZ_PR='tylko '+pr(UCZNIOWIE[2021],UCZNIOWIE[2025]),
+ PL26=mln(WYDATKI26),PL26IX=mln(PLAN26_IX[1]),WY26IX=mln(WYK26_IX[1]),DL25=mln(d[2025]),DLIX=mln(DLUG_IX26),
  DL27=mln(d[2027]),DL27OS=os(d[2027]),DL26=mln(d[2026]),V_W=str(WYDATKI),V_D=str(DOCHODY),NL=str(MIESZKANCY))
 for k,v in R.items(): T=T.replace('{{'+k+'}}',v)
 assert '{{' not in T, T[T.find('{{'):][:40]
