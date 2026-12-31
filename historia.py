@@ -36,6 +36,16 @@ DLUG_HIST = {2020:'40506783.30',2021:'41391205.30',2022:'39351205.30',2023:'3985
 DLUG_IX26, SPLATY_IX26 = D('41323259.30'), D('2719192.04')
 
 # dział 801: rok: (codzienne, inwestycje, razem) wykonane
+# rok: (pożyczone, spłacone) w ciągu roku: kredyty, pożyczki i obligacje, bez pożyczek udzielonych przez gminę
+# (sprawozdania roczne, rozdziały Przychody i Rozchody oraz tabela "Zmiana stanu zadłużenia")
+FINANSOWANIE = {
+ 2021:('5700000.00','4815578.00'),
+ 2022:('3044000.00','5084000.00'),
+ 2023:('2000000.00','1500000.00'),
+ 2024:('0','1314277.00'),
+ 2025:('41886858.16','36381335.12'),
+}
+
 OSWIATA = {
  2015:('17781836.99','77003.92','17858840.91'),2016:('18843579.09','459418.86','19302997.95'),
  2017:('18825060.81','552649.96','19377710.77'),2018:('20381818.57','2088341.57','22470160.14'),
@@ -78,6 +88,7 @@ def sprawdz_historie():
     for i,y in enumerate(LATA_L): eq(f'{y} ludność',sum(w[i] for w in WIEK.values()),LUDNOSC[i])
     eq('2026 IX deficyt',PLAN26_IX[1]-PLAN26_IX[0],'28235512.22'); eq('2026 IX wykonanie',WYK26_IX[0]-WYK26_IX[1],'9064449.14')
     eq('dług 2025',D(DLUG_HIST[2024])+D('5505523.04'),DLUG_HIST[2025]); eq('dług 2024',D(DLUG_HIST[2023])-D('1314277'),DLUG_HIST[2024])
+    for y,(p,s) in FINANSOWANIE.items(): eq(f'dług {y} z pożyczek i spłat',D(DLUG_HIST[y-1])+D(p)-D(s),DLUG_HIST[y])
     eq('dług IX 2026',D(DLUG_HIST[2025])-SPLATY_IX26,DLUG_IX26)
     return z
 if __name__=='__main__': print('\n'.join(sprawdz_historie()) or 'Historia: wszystko zgodne.')

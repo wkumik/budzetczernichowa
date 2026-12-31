@@ -57,14 +57,19 @@ sm=max(abs(v) for _,v,_ in sal)
 saldo=''.join(f'<li><span>{y}{f" <small>{o}</small>" if o else ""}</span><div class="os0" aria-hidden="true"><i class="{"pl" if v>0 else "mi"}" style="width:{abs(v)/sm*75:.2f}%"></i></div><b>{"zostało" if v>0 else "brakuje"} {mln(abs(v))}</b></li>' for y,v,o in sal)
 
 # --- plan a wykonanie
-def wyn(v): return f'{mln(abs(v))} {"nadwyżki" if v>0 else "deficytu"}'
+def wyn(plan,wyk):
+    a=f'Dochody były o <b>{mln(abs(wyk))} {"wyższe" if wyk>0 else "niższe"}</b> od wydatków'
+    return a+f' (w planie {"wyższe" if plan>0 else "niższe"} o {mln(abs(plan))})'
+def poz(y):
+    p,s=map(D,FINANSOWANIE[y]); z=p-s
+    return (f'Gmina pożyczyła {mln(p)} i spłaciła {mln(s)} długu' if p else f'Gmina nic nie pożyczyła i spłaciła {mln(s)} długu')+f', więc dług {"wzrósł" if z>0 else "spadł"} o {mln(abs(z))}.'
 pmx=max(D(w) for t in PLANY.values() for _,w in t)
 plany=''
 for y,t in sorted(PLANY.items(),reverse=True):
     r=[D(a)-D(w) for a,w in t]
     assert r[2]>r[0] and D(t[2][1])<min(D(t[0][1]),D(t[1][1])),y
     pa=''.join(f'<span>{n}</span><div class="pas2" aria-hidden="true"><i class="{c}" style="width:{D(w)/pmx*100:.2f}%"></i></div><b>{mln(w)}</b>' for n,c,(_,w) in zip(('plan','po zmianach','wydane'),('p1','p2','wy'),t))
-    plany+=f'<li><h3>{y}</h3><p class="wynik">Planowano {wyn(r[0])}, wyszło <b>{wyn(r[2])}</b></p><div class="lata">{pa}</div></li>'
+    plany+=f'<li><h3>{y}</h3><p class="wynik">{wyn(r[0],r[2])}</p><div class="lata">{pa}</div><small>{poz(y)}</small></li>'
 plany_t=''.join(f'<tr><td>{y}'+''.join(f'<td>{mln(t[k][j])}' for j in(0,1) for k in range(3)) for y,t in PLANY.items())
 
 # --- oświata (dział 801)
